@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T00:49:49.540Z",
+  "updatedAt": "2026-12-11T03:07:48.415Z",
   "items": {
     "curated:kesuan-zhyao-2026": {
       "id": "curated:kesuan-zhyao-2026",
@@ -45368,9 +45368,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -45382,8 +45382,8 @@
         "keji"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45396,9 +45396,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "奖金总额10万元人民币（含税），大赛组委会将根据专家评审打分进行最终排名，取前六名发",
       "status": "open",
@@ -45410,8 +45410,8 @@
         "keji"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45424,9 +45424,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -45438,8 +45438,8 @@
         "kfyy"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45452,9 +45452,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -45466,8 +45466,8 @@
         "kfyy"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45480,9 +45480,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -45494,8 +45494,8 @@
         "kfyy"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45534,9 +45534,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "奖金奖品、快递邮寄等费用），恳请参赛者谅解为盼",
       "status": "open",
@@ -45548,8 +45548,8 @@
         "chuangye"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45562,9 +45562,9 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -45576,8 +45576,8 @@
         "chuangye"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -45644,12 +45644,12 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-07-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2026-07-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "奖金池、实习秋招直通：MoonBit × CCF 开源创新大赛报名开启中！ - 科技",
-      "status": "closed",
+      "status": "open",
       "category": "general",
       "region": "cn",
       "confidence": "",
@@ -45658,13 +45658,11 @@
         "keji"
       ],
       "reminded": {
-        "2026-11-21": [
-          3,
-          1,
-          0
+        "2026-12-12": [
+          1
         ]
       },
-      "closedReported": true
+      "closedReported": false
     },
     "jingsai:23745": {
       "id": "jingsai:23745",
@@ -45776,12 +45774,12 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-11-15",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2026-11-15",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
-      "status": "closed",
+      "status": "open",
       "category": "general",
       "region": "cn",
       "confidence": "",
@@ -45790,13 +45788,11 @@
         "chuangye"
       ],
       "reminded": {
-        "2026-11-21": [
-          3,
-          1,
-          0
+        "2026-12-12": [
+          1
         ]
       },
-      "closedReported": true
+      "closedReported": false
     },
     "jingsai:24074": {
       "id": "jingsai:24074",
@@ -46399,14 +46395,14 @@
     "jingsai:23977": {
       "id": "jingsai:23977",
       "source": "jingsai",
-      "name": "【“互联网+”】2026年第四届“互联网+”技能应用赛报名通知",
+      "name": "2026年第四届“互联网+”技能应用赛报名通知",
       "url": "https://www.52jingsai.com/article-23977-1.html",
       "organizer": "",
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -46418,8 +46414,8 @@
         "keji"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -47210,9 +47206,9 @@
       "organizer": "",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -47224,8 +47220,8 @@
         "keji"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -47294,9 +47290,9 @@
       "organizer": "",
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -47308,8 +47304,8 @@
         "keji"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -47322,9 +47318,9 @@
       "organizer": "",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "奖金",
       "status": "open",
@@ -47336,8 +47332,8 @@
         "keji"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -47438,9 +47434,9 @@
       "organizer": "",
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-01-10",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-01-10",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "",
       "status": "open",
@@ -47452,8 +47448,8 @@
         "chuangye"
       ],
       "reminded": {
-        "2027-01-10": [
-          30
+        "2026-12-12": [
+          1
         ]
       },
       "closedReported": false
@@ -47577,9 +47573,9 @@
       "organizer": "",
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-11",
-      "deadline": "2027-02-28",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2027-02-28",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "奖金5万元）、白鹭金奖6名（产品组每个类别各1名，每名奖金2万元",
       "status": "open",
@@ -47591,7 +47587,9 @@
         "kfyy"
       ],
       "reminded": {
-        "2027-02-28": []
+        "2026-12-12": [
+          1
+        ]
       },
       "closedReported": false
     },
@@ -47627,12 +47625,12 @@
       "organizer": "",
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-09-30",
+      "deadline": "2026-12-12",
       "regDeadline": null,
-      "effectiveDeadline": "2026-09-30",
+      "effectiveDeadline": "2026-12-12",
       "deadlineIsReg": false,
       "prize": "奖金等，具体以专项赛、揭榜挂帅专题方案为准",
-      "status": "closed",
+      "status": "open",
       "category": "general",
       "region": "cn",
       "confidence": "",
@@ -47640,8 +47638,12 @@
         "cn-contest",
         "chuangye"
       ],
-      "reminded": {},
-      "closedReported": true
+      "reminded": {
+        "2026-12-12": [
+          1
+        ]
+      },
+      "closedReported": false
     },
     "curated:bohrium-ai-product-december-2026": {
       "id": "curated:bohrium-ai-product-december-2026",
@@ -47819,6 +47821,110 @@
       "tags": [
         "ai4s",
         "agentic-science"
+      ],
+      "reminded": {},
+      "closedReported": true
+    },
+    "jingsai:24248": {
+      "id": "jingsai:24248",
+      "source": "jingsai",
+      "name": "第四届全国先进计算技术创新大赛",
+      "url": "https://www.52jingsai.com/article-24248-1.html",
+      "organizer": "",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-12",
+      "regDeadline": null,
+      "effectiveDeadline": "2026-12-12",
+      "deadlineIsReg": false,
+      "prize": "奖金设置",
+      "status": "open",
+      "category": "general",
+      "region": "cn",
+      "confidence": "",
+      "tags": [
+        "cn-contest",
+        "keji"
+      ],
+      "reminded": {
+        "2026-12-12": [
+          1
+        ]
+      },
+      "closedReported": false
+    },
+    "dayan:bc6fab896b17781b004038535d02faa9": {
+      "id": "dayan:bc6fab896b17781b004038535d02faa9",
+      "source": "dayan",
+      "name": "「从原子到星系」AI4S 科学智能体后训练挑战赛",
+      "url": "https://rsi-judge.115.zone/#/c/ai4s-2026/register",
+      "organizer": "情感机器 | 腾讯云 | 大衍AI4S社区 | 他山科学智能社区",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2027-01-25",
+      "regDeadline": "2026-12-30",
+      "effectiveDeadline": "2026-12-30",
+      "deadlineIsReg": true,
+      "prize": "",
+      "status": "open",
+      "category": "ai4s",
+      "region": "cn",
+      "confidence": "",
+      "tags": [
+        "ai4s",
+        "agent"
+      ],
+      "reminded": {
+        "2026-12-30": [
+          30
+        ]
+      },
+      "closedReported": false
+    },
+    "dayan:3dcd4ae66a9a571f018ab0b7670d89f8": {
+      "id": "dayan:3dcd4ae66a9a571f018ab0b7670d89f8",
+      "source": "dayan",
+      "name": "OmniEEG Challenge 2026 非侵入式脑机接口EEG基础模型算法竞赛",
+      "url": "https://docs.qq.com/form/page/DWWpuYWp5enBReVRG#/fill",
+      "organizer": "南方科技大学 | 深圳河套学院 | 腾讯云 | 大衍AI4S社区",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-19",
+      "regDeadline": "2026-10-31",
+      "effectiveDeadline": "2026-10-31",
+      "deadlineIsReg": true,
+      "prize": "¥20 万",
+      "status": "closed",
+      "category": "ai4s",
+      "region": "cn",
+      "confidence": "",
+      "tags": [
+        "ai4s",
+        "eeg"
+      ],
+      "reminded": {},
+      "closedReported": true
+    },
+    "dayan:b1f5aa9b6a9b923c0641421741941bc9": {
+      "id": "dayan:b1f5aa9b6a9b923c0641421741941bc9",
+      "source": "dayan",
+      "name": "SciencePal AI4Science Hackathon",
+      "url": "https://sciencepal.ai/hackathon",
+      "organizer": "香港城市大学 | 腾讯云 | 大衍AI4S社区",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-03",
+      "regDeadline": "2026-10-24",
+      "effectiveDeadline": "2026-10-24",
+      "deadlineIsReg": true,
+      "prize": "HKD 84,000",
+      "status": "closed",
+      "category": "ai4s",
+      "region": "cn",
+      "confidence": "",
+      "tags": [
+        "ai4s",
+        "hackathon"
       ],
       "reminded": {},
       "closedReported": true
