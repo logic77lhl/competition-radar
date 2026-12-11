@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T04:34:35.978Z",
+  "updatedAt": "2026-12-11T16:01:57.186Z",
   "items": {
     "curated:kesuan-zhyao-2026": {
       "id": "curated:kesuan-zhyao-2026",
@@ -1275,9 +1275,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "reinforcement learning",
-        "artificial intelligence",
         "games",
+        "artificial intelligence",
+        "reinforcement learning",
         "custom metric"
       ],
       "reminded": {
@@ -11715,9 +11715,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "beginner",
         "tabular",
+        "binary classification",
         "categorizationaccuracy"
       ],
       "reminded": {
@@ -11798,9 +11798,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
-        "tabular",
         "beginner",
+        "tabular",
+        "binary classification",
         "categorizationaccuracy"
       ],
       "reminded": {
@@ -11856,9 +11856,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
-        "time series analysis",
         "beginner",
+        "time series analysis",
+        "tabular",
         "rmsle"
       ],
       "reminded": {
@@ -11886,8 +11886,8 @@
       "confidence": "",
       "tags": [
         "nlp",
-        "binary classification",
         "text",
+        "binary classification",
         "custom metric"
       ],
       "reminded": {
@@ -11969,9 +11969,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
-        "text",
         "nlp",
+        "text",
+        "multiclass classification",
         "categorizationaccuracy"
       ],
       "reminded": {
@@ -24745,9 +24745,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "signal processing",
         "robotics",
+        "tabular",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -24772,8 +24772,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "regression",
+        "tabular",
         "rmse"
       ],
       "reminded": {},
@@ -24798,10 +24798,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "regression",
         "tabular",
         "beginner",
         "animals",
+        "regression",
         "mean absolute error"
       ],
       "reminded": {},
@@ -24826,8 +24826,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "movies and tv shows",
         "tabular",
+        "movies and tv shows",
         "rmsle"
       ],
       "reminded": {},
@@ -24930,8 +24930,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "tabular",
+        "binary classification",
         "auc"
       ],
       "reminded": {},
@@ -24956,8 +24956,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "agriculture",
+        "image",
         "mcauc"
       ],
       "reminded": {},
@@ -25009,9 +25009,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "pollution",
         "time series analysis",
         "tabular",
-        "pollution",
         "mcrmsle"
       ],
       "reminded": {},
@@ -25063,8 +25063,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "tabular",
+        "multiclass classification",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -25115,8 +25115,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "beginner",
+        "tabular",
         "binary classification",
         "categorizationaccuracy"
       ],
@@ -25169,8 +25169,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "computer vision",
+        "image",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -25221,9 +25221,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "beginner",
         "time series analysis",
         "tabular",
-        "beginner",
         "smape"
       ],
       "reminded": {},
@@ -25249,8 +25249,8 @@
       "confidence": "",
       "tags": [
         "beginner",
-        "tabular",
         "classification",
+        "tabular",
         "multiclass classification",
         "multiclassloss"
       ],
@@ -25301,8 +25301,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "tabular",
+        "binary classification",
         "auc"
       ],
       "reminded": {},
@@ -25327,8 +25327,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "medicine",
         "research",
+        "medicine",
         "cancer",
         "auc"
       ],
@@ -25354,9 +25354,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "basketball",
         "tabular",
+        "binary classification",
         "logloss"
       ],
       "reminded": {},
@@ -25381,9 +25381,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
-        "classification",
         "beginner",
+        "classification",
+        "tabular",
         "multiclass classification",
         "multiclassloss"
       ],
@@ -25409,8 +25409,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "tabular",
+        "binary classification",
         "auc"
       ],
       "reminded": {},
@@ -25463,9 +25463,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "beginner",
         "data cleaning",
+        "tabular",
         "custom metric"
       ],
       "reminded": {},
@@ -25517,10 +25517,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "health conditions",
-        "multiclass classification",
-        "tabular",
         "beginner",
+        "tabular",
+        "multiclass classification",
+        "health conditions",
         "map@{k}"
       ],
       "reminded": {},
@@ -25571,8 +25571,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "text",
+        "multiclass classification",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -25597,9 +25597,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tpu",
-        "image",
         "plants",
+        "image",
+        "tpu",
         "fscoremacro"
       ],
       "reminded": {},
@@ -25650,9 +25650,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
-        "image",
         "plants",
+        "image",
+        "multiclass classification",
         "custom metric"
       ],
       "reminded": {},
@@ -25703,9 +25703,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "regression",
-        "tabular",
         "beginner",
+        "tabular",
+        "regression",
         "rmse"
       ],
       "reminded": {},
@@ -25756,10 +25756,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "regression",
-        "tabular",
-        "beginner",
         "physics",
+        "beginner",
+        "tabular",
+        "regression",
         "rmse"
       ],
       "reminded": {},
@@ -25810,9 +25810,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "housing",
         "beginner",
+        "tabular",
         "regression",
         "rmse"
       ],
@@ -25838,9 +25838,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "beginner",
         "tabular",
+        "binary classification",
         "auc"
       ],
       "reminded": {},
@@ -25865,9 +25865,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
-        "beginner",
         "business",
+        "beginner",
+        "tabular",
         "binary classification",
         "auc"
       ],
@@ -25919,8 +25919,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "physics",
         "geology",
+        "physics",
         "signal processing",
         "mae"
       ],
@@ -25972,8 +25972,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
         "crowdfunding",
+        "binary classification",
         "auc"
       ],
       "reminded": {},
@@ -26047,8 +26047,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "covid19",
         "tabular",
+        "covid19",
         "mcrmsle"
       ],
       "reminded": {},
@@ -26073,8 +26073,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "animals",
+        "image",
         "map@{k}"
       ],
       "reminded": {},
@@ -26125,9 +26125,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "food",
         "text",
         "multiclass classification",
+        "food",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -26152,8 +26152,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "plants",
+        "image",
         "auc"
       ],
       "reminded": {},
@@ -26179,8 +26179,8 @@
       "confidence": "",
       "tags": [
         "video games",
-        "tabular",
         "logistic regression",
+        "tabular",
         "meancolumnwiselogloss"
       ],
       "reminded": {},
@@ -26206,8 +26206,8 @@
       "confidence": "",
       "tags": [
         "internet",
-        "binary classification",
         "text",
+        "binary classification",
         "auc"
       ],
       "reminded": {},
@@ -26257,9 +26257,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
-        "geospatial analysis",
         "cities and urban areas",
+        "geospatial analysis",
+        "tabular",
         "regression",
         "rmse"
       ],
@@ -26285,8 +26285,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "text",
+        "multiclass classification",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -26311,11 +26311,11 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "plants",
+        "cnn",
         "image",
         "regression",
         "transformer",
-        "plants",
-        "cnn",
         "r2 score"
       ],
       "reminded": {},
@@ -26367,8 +26367,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "forestry",
+        "tabular",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -26469,8 +26469,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "animals",
+        "tabular",
         "binary classification",
         "auc"
       ],
@@ -26570,8 +26570,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "card games",
+        "tabular",
         "multiclass classification",
         "categorizationaccuracy"
       ],
@@ -26597,8 +26597,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "covid19",
         "tabular",
+        "covid19",
         "mcrmsle"
       ],
       "reminded": {},
@@ -26649,8 +26649,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "optimization",
         "automobiles and vehicles",
+        "optimization",
         "custom metric"
       ],
       "reminded": {},
@@ -26724,8 +26724,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "board games",
+        "tabular",
         "mae"
       ],
       "reminded": {},
@@ -26776,8 +26776,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "text",
+        "multiclass classification",
         "fscoremacro"
       ],
       "reminded": {},
@@ -26802,8 +26802,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "plants",
+        "image",
         "fscoremacro"
       ],
       "reminded": {},
@@ -26854,8 +26854,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "biology",
+        "multiclass classification",
         "categorizationaccuracy"
       ],
       "reminded": {},
@@ -26906,8 +26906,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "text",
         "image",
+        "text",
         "ndcg@{k}"
       ],
       "reminded": {},
@@ -26981,8 +26981,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "public safety",
         "image",
+        "public safety",
         "map@{k}"
       ],
       "reminded": {},
@@ -27084,8 +27084,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "public safety",
         "image",
+        "public safety",
         "map@{k}"
       ],
       "reminded": {},
@@ -27110,8 +27110,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "plants",
+        "image",
         "fscoremacro"
       ],
       "reminded": {},
@@ -27211,10 +27211,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "earth and nature",
-        "classification",
         "computer vision",
+        "classification",
+        "image",
         "custom metric"
       ],
       "reminded": {},
@@ -27311,9 +27311,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "environment",
         "geospatial analysis",
         "image",
-        "environment",
         "meanbesterroratk"
       ],
       "reminded": {},
@@ -27365,9 +27365,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "animals",
         "plants",
+        "image",
         "meanbesterroratk"
       ],
       "reminded": {},
@@ -27443,8 +27443,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "clothing and accessories",
+        "image",
         "meanbesterroratk"
       ],
       "reminded": {},
@@ -27572,9 +27572,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "weather and climate",
         "data analytics",
-        "tabular",
-        "weather and climate"
+        "tabular"
       ],
       "reminded": {},
       "closedReported": true
@@ -27647,9 +27647,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "movies and tv shows",
         "text",
         "binary classification",
-        "movies and tv shows",
         "auc"
       ],
       "reminded": {},
@@ -27748,8 +27748,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "gan",
+        "image",
         "custom metric"
       ],
       "reminded": {},
@@ -27800,8 +27800,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "mathematics",
         "nlp",
+        "mathematics",
         "accuracy score"
       ],
       "reminded": {},
@@ -28099,8 +28099,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "finance",
+        "tabular",
         "regression",
         "custom metric"
       ],
@@ -28152,8 +28152,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "finance",
+        "tabular",
         "custom metric"
       ],
       "reminded": {},
@@ -28330,10 +28330,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "video",
         "football",
         "sports",
         "computer vision",
+        "video",
         "custom metric"
       ],
       "reminded": {},
@@ -28358,8 +28358,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "business",
+        "tabular",
         "smape"
       ],
       "reminded": {},
@@ -28463,10 +28463,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "simulations",
         "games",
         "artificial intelligence",
         "reinforcement learning",
+        "simulations",
         "custom metric"
       ],
       "reminded": {},
@@ -28491,9 +28491,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "healthcare",
         "biology",
+        "tabular",
         "custom metric"
       ],
       "reminded": {},
@@ -28545,8 +28545,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "text",
         "nlp",
+        "text",
         "custom metric"
       ],
       "reminded": {},
@@ -28571,8 +28571,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "artificial intelligence",
         "games",
+        "artificial intelligence",
         "reinforcement learning",
         "simulations",
         "custom metric"
@@ -28647,9 +28647,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "regression",
-        "tabular",
         "manufacturing",
+        "tabular",
+        "regression",
         "rmsle"
       ],
       "reminded": {},
@@ -28802,8 +28802,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "computer vision",
+        "image",
         "custom metric"
       ],
       "reminded": {},
@@ -28976,8 +28976,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "diseases",
         "healthcare",
+        "diseases",
         "auc"
       ],
       "reminded": {},
@@ -29147,8 +29147,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "sports",
         "basketball",
+        "sports",
         "tabular",
         "logloss"
       ],
@@ -29272,8 +29272,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "tabular",
+        "multiclass classification",
         "fscorebetamicro"
       ],
       "reminded": {},
@@ -30286,9 +30286,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "reinforcement learning",
         "games",
         "artificial intelligence",
+        "reinforcement learning",
         "custom metric"
       ],
       "reminded": {},
@@ -30338,8 +30338,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "simulations",
         "video games",
+        "simulations",
         "custom metric"
       ],
       "reminded": {},
@@ -30440,8 +30440,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "sports",
         "basketball",
+        "sports",
         "logloss"
       ],
       "reminded": {},
@@ -30612,8 +30612,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "adversarial learning",
         "image",
+        "adversarial learning",
         "custom metric"
       ],
       "reminded": {},
@@ -30712,9 +30712,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "binary classification",
-        "tabular",
         "beginner",
+        "tabular",
+        "binary classification",
         "roc auc score"
       ],
       "reminded": {},
@@ -30765,9 +30765,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
-        "time series analysis",
         "beginner",
+        "time series analysis",
+        "tabular",
         "rmse"
       ],
       "reminded": {},
@@ -30819,10 +30819,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "beginner",
+        "tabular",
         "binary classification",
         "multilabel classification",
-        "tabular",
-        "beginner",
         "roc auc score"
       ],
       "reminded": {},
@@ -30873,10 +30873,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "beginner",
-        "health conditions",
+        "tabular",
         "binary classification",
+        "health conditions",
         "auc"
       ],
       "reminded": {},
@@ -30901,9 +30901,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "regression",
         "beginner",
         "tabular",
+        "regression",
         "rmse"
       ],
       "reminded": {},
@@ -30928,9 +30928,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
-        "beginner",
         "housing",
+        "beginner",
+        "tabular",
         "rmse"
       ],
       "reminded": {},
@@ -30982,10 +30982,10 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "simulations",
-        "reinforcement learning",
-        "artificial intelligence",
         "games",
+        "artificial intelligence",
+        "reinforcement learning",
+        "simulations",
         "custom metric"
       ],
       "reminded": {},
@@ -31036,8 +31036,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "sports",
         "basketball",
+        "sports",
         "rmse"
       ],
       "reminded": {},
@@ -47487,12 +47487,12 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-12-12",
+      "deadline": "2026-07-10",
       "regDeadline": null,
-      "effectiveDeadline": "2026-12-12",
+      "effectiveDeadline": "2026-07-10",
       "deadlineIsReg": false,
       "prize": "奖金池、实习秋招直通：MoonBit × CCF 开源创新大赛报名开启中！ - 科技",
-      "status": "open",
+      "status": "closed",
       "category": "general",
       "region": "cn",
       "kind": "competition",
@@ -47508,7 +47508,7 @@
           1
         ]
       },
-      "closedReported": false
+      "closedReported": true
     },
     "jingsai:23745": {
       "id": "jingsai:23745",
@@ -47621,12 +47621,12 @@
       "organizer": "",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-12-12",
+      "deadline": "2026-11-15",
       "regDeadline": null,
-      "effectiveDeadline": "2026-12-12",
+      "effectiveDeadline": "2026-11-15",
       "deadlineIsReg": false,
       "prize": "",
-      "status": "open",
+      "status": "closed",
       "category": "general",
       "region": "cn",
       "kind": "competition",
@@ -47642,7 +47642,7 @@
           1
         ]
       },
-      "closedReported": false
+      "closedReported": true
     },
     "jingsai:24074": {
       "id": "jingsai:24074",
@@ -49005,8 +49005,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "beginner",
         "tabular",
+        "beginner",
         "roc auc score"
       ],
       "reminded": {
@@ -49475,9 +49475,9 @@
       "organizer": "",
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-12-12",
+      "deadline": "2027-02-28",
       "regDeadline": null,
-      "effectiveDeadline": "2026-12-12",
+      "effectiveDeadline": "2027-02-28",
       "deadlineIsReg": false,
       "prize": "奖金5万元）、白鹭金奖6名（产品组每个类别各1名，每名奖金2万元",
       "status": "open",
@@ -49490,11 +49490,7 @@
         "kfyy"
       ],
       "reminded": {
-        "2026-12-12": [
-          7,
-          3,
-          1
-        ]
+        "2027-02-28": []
       },
       "closedReported": false
     },
@@ -49531,12 +49527,12 @@
       "organizer": "",
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-11",
-      "deadline": "2026-12-12",
+      "deadline": "2026-09-30",
       "regDeadline": null,
-      "effectiveDeadline": "2026-12-12",
+      "effectiveDeadline": "2026-09-30",
       "deadlineIsReg": false,
       "prize": "奖金等，具体以专项赛、揭榜挂帅专题方案为准",
-      "status": "open",
+      "status": "closed",
       "category": "general",
       "region": "cn",
       "kind": "competition",
@@ -49552,7 +49548,7 @@
           1
         ]
       },
-      "closedReported": false
+      "closedReported": true
     },
     "curated:bohrium-ai-product-december-2026": {
       "id": "curated:bohrium-ai-product-december-2026",
@@ -49874,6 +49870,7 @@
       ],
       "reminded": {
         "2026-12-14": [
+          14,
           7,
           3
         ]
@@ -49903,6 +49900,7 @@
       ],
       "reminded": {
         "2026-12-14": [
+          14,
           7,
           3
         ]
@@ -49932,6 +49930,7 @@
       ],
       "reminded": {
         "2026-12-14": [
+          14,
           7,
           3
         ]
@@ -49961,6 +49960,7 @@
       ],
       "reminded": {
         "2026-12-14": [
+          14,
           7,
           3
         ]
@@ -49990,6 +49990,7 @@
       ],
       "reminded": {
         "2026-12-14": [
+          14,
           7,
           3
         ]
