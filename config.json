@@ -110,6 +110,13 @@
       "home": "https://play.bohrium.com/",
       "note": "玻尔（深势科技）Agentic Science 平台，有公开 JSON API：/api/hackathon/seasons 给赛季起止与 rounds，/api/contests 给已登记的赛事卡（简介/类型）。**hackathon origin 的 180+ 条是赛季内的题，不是赛事**，只按 season 收。接口不返回奖金与名额；周赛（bohr-product）期次在前端写死，走 curated.json。"
     },
+    "dayan": {
+      "enabled": true,
+      "label": "大衍 AI4S",
+      "region": "cn",
+      "home": "https://science.tencent.com/dayanAI4S/activities/",
+      "note": "腾讯云大衍 AI4S 社区的活动赛事页（Nuxt 3）。数据在 CloudBase CMS 代理 /cmsProxy?model=activities 里，代理地址只写在页面 window.__NUXT__ 配置中，拿不到就退回页面 SSR 的 _payload.json（devalue 扁平数组）。**只收 type=竞赛**：大衍 Talk、研讨会、赛前论坛、体验角都混在同一页，收进来会把在办总表灌成噪声。"
+    },
     "lablab": {
       "enabled": true,
       "label": "lablab.ai",

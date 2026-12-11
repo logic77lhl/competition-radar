@@ -25,7 +25,7 @@
 
 它跑 `run-daily.ps1` → `radar.mjs`，然后：
 
-1. 并发抓取 14 个来源（约 8–14 秒，取决于 Kaggle 翻页和网络抖动）；
+1. 并发抓取 15 个来源（约 8–14 秒，取决于 Kaggle 翻页和网络抖动）；
 2. 归一化 + **跨来源去重**（同一场比赛同时挂在 Kaggle 和 ML Contests 上只算一条）；
 3. **把「报名截止」和「提交截止」分开算**，取更早的那个作为真正卡人的日期
    （Kaggle 上这两个日期常常差一周，错过报名就完全没机会了）；所有日期统一换算成**北京时间**；
@@ -164,7 +164,7 @@ node tools\replay-quality.mjs --json     # 机器可读
 npm test    # node --test，钉死门禁边界与日期/去重等纯函数
 ```
 
-## 五、数据来源（实测状态，2026-11-10）
+## 五、数据来源（实测状态，2026-12-11 新增大衍 AI4S）
 
 | 来源 | 抓法 | 能拿到什么 | 状态 |
 |---|---|---|---|
@@ -181,6 +181,7 @@ npm test    # node --test，钉死门禁边界与日期/去重等纯函数
 | **lablab.ai** | 列表页取 `/ai-hackathons/<slug>` + 详情页内嵌 JSON-LD `Event` | AI 黑客松，更新最快。标题和起止日都在详情页的 JSON-LD 里（Next.js App Router 的 flight 流，要先拼 `self.__next_f.push`） | ✅ 12 条（每次最多抓 20 个详情页） |
 | **人工维护清单** | `curated.json` | 逐个抓页面核实过的国内赛事（含 AI4S 专项）；第三方转述的标 ⚠️ | ✅ 24 条 |
 | **玻尔 Playground** | 公开 JSON API：`/api/hackathon/seasons` + `/api/contests` | 玻尔（深势科技）的 Agentic Science 平台。**按赛季（season）收，一道赛季算一条**；`/api/challenges?origin=hackathon` 的 180+ 条是赛季内的题，不是赛事，不收。接口**不返回奖金与名额**，所以进不了「可捡清单」；`endAt` 为 null 或一年以上的占位日期按「未标截止」处理。**周赛（bohr-product）期次写死在前端 bundle，没有接口**，只能进 `curated.json` | ✅ 6 条（在办 2，含科学骑士大师赛 / PKU Muon 2026） |
+| **大衍 AI4S** | 页面配置里的 CloudBase CMS 代理 `/cmsProxy?model=activities`；拿不到就退回 SSR `_payload.json`（Nuxt devalue 扁平数组） | 腾讯云教育的大衍 AI4S 社区活动页。Talk / 研讨会 / 赛前论坛 / 体验角和竞赛混在一起，**只收 `type=竞赛`**；奖金、主办、报名截止、提交截止都有结构化字段，`end_at` 是毫秒时间戳或 ISO，且常为「最后一天次日 00:00」的排他边界，要减 1 秒 | ✅ 3 条（在办 1：从原子到星系 AI4S 后训练挑战赛；另 2 条已截止） |
 | **AIBetas 竞赛日历** | 列表页 HTML（**服务端渲染**） | 国内 AIGC / 应用创作赛（地方政府、文旅、创业公司主办）。`article.competition-calendar-agenda-item` 结构稳定，标题里带奖金、日期块给截止日 | ✅ 10 条（聚合站转述，标 ⚠️） |
 | CTFtime | JSON API | 网络安全 CTF 赛历 | ⏸ 默认关闭（与 AI 无关） |
 
@@ -230,9 +231,10 @@ AITOP100 内嵌了 518 KB 的 `__INITIAL_STATE__`，解开一看是 AIGC 资讯�
 **国内大厂 / 政府赛事（结构性问题）**
 
 CCF BDCI、讯飞、飞桨、华为云、腾讯/字节/蚂蚁/美团/京东/滴滴/快手 的算法大赛，
-以及互联网+、挑战杯、数学建模、蓝桥杯 —— **目前没有一个是自动源**，
+以及互联网+、挑战杯、数学建模、蓝桥杯 —— **基本没有自动源**，
 全靠 `curated.json` 手工维护（天池 9 条、我爱竞赛网 3 条就是手工进去的）。
-这是现在最明显的地域盲区：14 个自动源里，中文平台只有 DataFountain、AIBetas、我爱竞赛网、玻尔 Playground 四个。
+腾讯云大衍 AI4S 的赛事已接入（`dayan` 源），但只覆盖 AI4S 赛道。
+这是现在最明显的地域盲区：15 个自动源里，中文平台只有 DataFountain、AIBetas、我爱竞赛网、玻尔 Playground、大衍 AI4S 五个。
 
 ## 六、加来源 / 加人工条目
 
@@ -289,7 +291,7 @@ competition-radar/
     server.mjs          HTTP 服务：/api/state、/api/run、/api/log、/api/report、/api/raw
     index.html          单文件 UI（无构建步骤）
   lib/util.mjs         HTTP 重试、日期解析（ISO / "15 Oct 2026" / "2026.04.07" / 中文日期）、分类器
-  lib/sources.mjs      14 个来源适配器 + 跨来源优先级表 + 黑客松关键词过滤
+  lib/sources.mjs      15 个来源适配器 + 跨来源优先级表 + 黑客松关键词过滤
   lib/digest.mjs       五段式摘要（markdown + 自包含 HTML）
   lib/certainty.mjs    确定性评分：解析奖金/名额/队伍数 → 单份奖金 → S/A/B/C 分档
   lib/quality.mjs      采集质量门禁（纯函数）：来源健康比例 + 记录数基线，判定是否停发
