@@ -117,6 +117,13 @@
       "home": "https://science.tencent.com/dayanAI4S/activities/",
       "note": "腾讯云大衍 AI4S 社区的活动赛事页（Nuxt 3）。数据在 CloudBase CMS 代理 /cmsProxy?model=activities 里，代理地址只写在页面 window.__NUXT__ 配置中，拿不到就退回页面 SSR 的 _payload.json（devalue 扁平数组）。**只收 type=竞赛**：大衍 Talk、研讨会、赛前论坛、体验角都混在同一页，收进来会把在办总表灌成噪声。"
     },
+    "zindi": {
+      "enabled": true,
+      "label": "Zindi",
+      "region": "intl",
+      "home": "https://zindi.africa/competitions",
+      "note": "非洲/新兴市场的数据科学竞赛平台，公益、农业、公卫题为主，队伍规模通常几百人。公开 JSON API：/v1/competitions?status=open；分页有怪癖（per_page=100 配 status=open 返回空），按默认页翻。reward 用空格做千分位，库里会先补成逗号再算金额。"
+    },
     "lablab": {
       "enabled": true,
       "label": "lablab.ai",
@@ -141,7 +148,6 @@
     { "name": "和鲸社区", "url": "https://www.heywhale.com/home", "note": "前端渲染" },
     { "name": "琶洲算法大赛", "url": "https://www.aicompetition-pz.com/topic", "note": "赛题详情页的截止日需人工确认" },
     { "name": "Devpost 黑客松", "url": "https://devpost.com/hackathons", "note": "Cloudflare 403，脚本无法抓取" },
-    { "name": "Zindi", "url": "https://zindi.africa/competitions", "note": "前端渲染" },
     { "name": "赛氪", "url": "https://www.saikr.com/", "note": "前端渲染" },
     { "name": "我爱竞赛网", "url": "https://www.52jingsai.com/", "note": "GBK 编码，首页为分类导航；具体赛事文章页可读" },
     { "name": "AITOP100", "url": "https://www.aitop100.cn/", "note": "赛事聚合；/competition 路径 404，需从首页找入口" },
