@@ -1,8 +1,8 @@
 # 参赛机会雷达 · 2026-12-11
 
-> 采集时间 2026-12-11 04:13:39Z，耗时 9.6s。本次共 1898 条记录，其中在办且有截止日 74 条、新增 10 条、临近截止提醒 23 条。
+> 采集时间 2026-12-11 04:34:35Z，耗时 17.4s。本次共 1904 条记录，其中在办且有截止日 79 条、新增 6 条、临近截止提醒 22 条。
 
-**一句话**：发现 10 个此前没见过的赛事；有 23 个截止日在 30 天内。
+**一句话**：发现 6 个此前没见过的赛事；有 22 个截止日在 30 天内。
 
 > 已合并 143 条跨来源重复记录（同一赛事同时出现在多个平台）。
 
@@ -47,59 +47,50 @@
 
 ## 一、临近截止（该动手了）
 
-| 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
-|---|---|---|---|---|---|---|
-| 2026-12-12 | — | 1 天 | [报名开启！第三届青年绿色科技创新大赛！](https://www.52jingsai.com/article-24228-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [2027第七届智能无人系统应用挑战赛（第一轮通知）](https://www.52jingsai.com/article-24240-1.html) | 综合 | 奖金 | jingsai |
-| 2026-12-12 | — | 1 天 | [第一届“顺丰杯”全国大学生数智物流与供应链实践创新大赛](https://www.52jingsai.com/article-24232-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [第四届全国先进计算技术创新大赛](https://www.52jingsai.com/article-24248-1.html) | 综合 | 奖金设置 | jingsai |
-| 2026-12-12 | — | 1 天 | [2026年第四届“互联网+”技能应用赛报名通知](https://www.52jingsai.com/article-23977-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [【免费答题领证书】2026年全国大学生科技知识竞赛报名通知](https://www.52jingsai.com/article-23677-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [关于举办第四届“声华杯”声学技术大赛的通知](https://www.52jingsai.com/article-23809-1.html) | 综合 | 奖金总额10万元人民币（含税），大赛组委会将根据专家评审打分进行最终排名，取前六名发 | jingsai |
-| 2026-12-12 | — | 1 天 | [15万奖金池、实习秋招直通：MoonBit × CCF 开源创新大赛报名开启中！](https://www.52jingsai.com/article-23739-1.html) | 综合 | 奖金池、实习秋招直通：MoonBit × CCF 开源创新大赛报名开启中！ - 科技 | jingsai |
-| 2026-12-12 | — | 1 天 | [第七届“白鹭杯”海峡工业设计大奖赛](https://www.52jingsai.com/article-24236-1.html) | 综合 | 奖金5万元）、白鹭金奖6名（产品组每个类别各1名，每名奖金2万元 | jingsai |
-| 2026-12-12 | — | 1 天 | [【12月26日全国统考，Office办公技能证书】工信部工业文化发展中心颁发，真题模拟，线上考试](https://www.52jingsai.com/article-18776-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [关于举办第五届全国高校国产软件应用与设计创新大赛的通知（1号通知）](https://www.52jingsai.com/article-23679-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [2026第二届全国青少年智能无人系统应用大赛](https://www.52jingsai.com/article-23660-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [【初赛免费答题领证书】2026年第七届全国大学生职业发展大赛](https://www.52jingsai.com/article-23876-1.html) | 综合 | 奖金奖品、快递邮寄等费用），恳请参赛者谅解为盼 | jingsai |
-| 2026-12-12 | — | 1 天 | [【初赛免费答题，决赛可组队】2026年全国大学生创新创业能力大赛报名通知](https://www.52jingsai.com/article-23659-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [第十五届中国创新创业大赛人工智能创新应用专业赛](https://www.52jingsai.com/article-24150-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [【教育部等主办】关于公布中国国际大学生创新大赛（2026）评审规则通知](https://www.52jingsai.com/article-24018-1.html) | 综合 | — | jingsai |
-| 2026-12-12 | — | 1 天 | [第六届全国大学生乡村振兴大赛](https://www.52jingsai.com/article-24000-1.html) | 综合 | 奖金等，具体以专项赛、揭榜挂帅专题方案为准 | jingsai |
-| 2026-12-14 | — | 3 天 | [Dis-Chem Product Data Enrichment Challenge](https://zindi.africa/competitions/dischem-product-data-entichment-challenge) | 综合 | $5,000 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [HOTOSM African Highway Segmentation Challenge](https://zindi.africa/competitions/hotosm-african-highway-segmentation) | 计算机视觉 | $2,500 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [BENIN Fongbe Tonal ASR Challenge](https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe) | 大模型 / Agent | $5,000 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [Underwater Vessel Noise Challenge by the French Embassy in South Africa](https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge) | 综合 | $5,000 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)](https://zindi.africa/competitions/GenAI-for-Good-Challenge) | 大模型 / Agent | $40,000 USD | IEEE Humanitarian Technologies x UNDP |
-| 2027-01-07 (报名) | 2027-01-14 | 27 天 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) | 综合 | €25,000 EUR | ITU |
+| 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
+|---|---|---|---|---|---|
+| 2026-12-12 | 1 天 | [报名开启！第三届青年绿色科技创新大赛！](https://www.52jingsai.com/article-24228-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [2027第七届智能无人系统应用挑战赛（第一轮通知）](https://www.52jingsai.com/article-24240-1.html) | 综合 | 奖金 | jingsai |
+| 2026-12-12 | 1 天 | [第一届“顺丰杯”全国大学生数智物流与供应链实践创新大赛](https://www.52jingsai.com/article-24232-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [第四届全国先进计算技术创新大赛](https://www.52jingsai.com/article-24248-1.html) | 综合 | 奖金设置 | jingsai |
+| 2026-12-12 | 1 天 | [2026年第四届“互联网+”技能应用赛报名通知](https://www.52jingsai.com/article-23977-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [【免费答题领证书】2026年全国大学生科技知识竞赛报名通知](https://www.52jingsai.com/article-23677-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [关于举办第四届“声华杯”声学技术大赛的通知](https://www.52jingsai.com/article-23809-1.html) | 综合 | 奖金总额10万元人民币（含税），大赛组委会将根据专家评审打分进行最终排名，取前六名发 | jingsai |
+| 2026-12-12 | 1 天 | [15万奖金池、实习秋招直通：MoonBit × CCF 开源创新大赛报名开启中！](https://www.52jingsai.com/article-23739-1.html) | 综合 | 奖金池、实习秋招直通：MoonBit × CCF 开源创新大赛报名开启中！ - 科技 | jingsai |
+| 2026-12-12 | 1 天 | [第七届“白鹭杯”海峡工业设计大奖赛](https://www.52jingsai.com/article-24236-1.html) | 综合 | 奖金5万元）、白鹭金奖6名（产品组每个类别各1名，每名奖金2万元 | jingsai |
+| 2026-12-12 | 1 天 | [【12月26日全国统考，Office办公技能证书】工信部工业文化发展中心颁发，真题模拟，线上考试](https://www.52jingsai.com/article-18776-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [关于举办第五届全国高校国产软件应用与设计创新大赛的通知（1号通知）](https://www.52jingsai.com/article-23679-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [2026第二届全国青少年智能无人系统应用大赛](https://www.52jingsai.com/article-23660-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [【初赛免费答题领证书】2026年第七届全国大学生职业发展大赛](https://www.52jingsai.com/article-23876-1.html) | 综合 | 奖金奖品、快递邮寄等费用），恳请参赛者谅解为盼 | jingsai |
+| 2026-12-12 | 1 天 | [【初赛免费答题，决赛可组队】2026年全国大学生创新创业能力大赛报名通知](https://www.52jingsai.com/article-23659-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [第十五届中国创新创业大赛人工智能创新应用专业赛](https://www.52jingsai.com/article-24150-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [【教育部等主办】关于公布中国国际大学生创新大赛（2026）评审规则通知](https://www.52jingsai.com/article-24018-1.html) | 综合 | — | jingsai |
+| 2026-12-12 | 1 天 | [第六届全国大学生乡村振兴大赛](https://www.52jingsai.com/article-24000-1.html) | 综合 | 奖金等，具体以专项赛、揭榜挂帅专题方案为准 | jingsai |
+| 2026-12-14 | 3 天 | [Dis-Chem Product Data Enrichment Challenge](https://zindi.africa/competitions/dischem-product-data-entichment-challenge) | 综合 | $5,000 USD | Zindi |
+| 2026-12-14 | 3 天 | [HOTOSM African Highway Segmentation Challenge](https://zindi.africa/competitions/hotosm-african-highway-segmentation) | 计算机视觉 | $2,500 USD | Zindi |
+| 2026-12-14 | 3 天 | [BENIN Fongbe Tonal ASR Challenge](https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe) | 大模型 / Agent | $5,000 USD | Zindi |
+| 2026-12-14 | 3 天 | [Underwater Vessel Noise Challenge by the French Embassy in South Africa](https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge) | 综合 | $5,000 USD | Zindi |
+| 2026-12-14 | 3 天 | [GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)](https://zindi.africa/competitions/GenAI-for-Good-Challenge) | 大模型 / Agent | $40,000 USD | IEEE Humanitarian Technologies x UNDP |
 
 ## 二、新增赛事（首次出现在雷达里）
 
-| 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
-|---|---|---|---|---|---|---|
-| 2026-12-14 | — | 3 天 | [Dis-Chem Product Data Enrichment Challenge](https://zindi.africa/competitions/dischem-product-data-entichment-challenge) | 综合 | $5,000 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [HOTOSM African Highway Segmentation Challenge](https://zindi.africa/competitions/hotosm-african-highway-segmentation) | 计算机视觉 | $2,500 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [BENIN Fongbe Tonal ASR Challenge](https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe) | 大模型 / Agent | $5,000 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [Underwater Vessel Noise Challenge by the French Embassy in South Africa](https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge) | 综合 | $5,000 USD | Zindi |
-| 2026-12-14 | — | 3 天 | [GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)](https://zindi.africa/competitions/GenAI-for-Good-Challenge) | 大模型 / Agent | $40,000 USD | IEEE Humanitarian Technologies x UNDP |
-| 2027-01-07 (报名) | 2027-01-14 | 27 天 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) | 综合 | €25,000 EUR | ITU |
-| 2027-02-06 | — | 57 天 | [AI Agents for RAN Challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge) | 综合 | €30,000 EUR | ITU |
-| 2027-02-14 | — | 65 天 | [Green Rising Methane Innovation Challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge) | 综合 | $10,000 USD | Zindi |
-| 2027-02-15 | — | 66 天 | [AMD Global Physical AI Behavioral Safety Challenge](https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge) | 科学智能 AI4S | $10,000 USD | Zindi |
-| 2027-03-02 | — | 81 天 | [FarmEdge TinyML Challenge](https://zindi.africa/competitions/farmedge-tinyml-challenge) | 综合 | $1,000 USD | ITU |
+| 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
+|---|---|---|---|---|---|
+| 2027-02-26 | 77 天 | [⚠️ 2027 腾讯犀牛鸟精英人才计划](https://ur.tencent.com/) | 综合 | 奖学金 + 一年校企双导师培养与访学（金额以当年公告为准） | 腾讯高校合作 |
+| 2027-03-31 | 110 天 | [⚠️ Google Summer of Code 2027](https://summerofcode.withgoogle.com/) | 综合 | 按项目规模发放 stipend（近年约 $1,500–6,600） | Google Open Source |
+| 2027-04-15 | 125 天 | [⚠️ 2027 科学探索奖](https://xplorerprize.org/) | 综合 | 每人 300 万元（5 年，可自由支配），每年不超过 50 人 | 新基石科学基金会（腾讯公司资助） |
+| 2027-06-28 | 199 天 | [⚠️ 2027 达摩院青橙奖](https://damo.alibaba.com/damo-academy-young-fellow) | 综合 | 奖金 + 科研资源（近年约 100 万元/人，以官网为准） | 阿里巴巴达摩院 / 阿里公益 |
+| 2027-10-08 | 301 天 | [⚠️ 2027 百度奖学金（第十四届）](https://scholarship.baidu.com/) | 综合 | 20 万元科研奖金/人，评选 10 人 | 百度 |
+| — | — | [开源之夏 2027（OSPP）](https://summer-ospp.ac.cn/) | 综合 | 结项劳务报酬 3,500–10,000 元/项目（税前，2026 规则） | 中国科学院软件研究所 |
 
 <details><summary>新增条目的取证线索</summary>
 
-- **Dis-Chem Product Data Enrichment Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2026-12-13T23:59:00.000Z（UTC）；奖金 $5,000 USD；939 人参赛；类型 competition
-- **HOTOSM African Highway Segmentation Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2026-12-13T23:59:00.000Z（UTC）；奖金 $2,500 USD；772 人参赛；类型 competition
-- **BENIN Fongbe Tonal ASR Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2026-12-13T23:59:00.000Z（UTC）；奖金 $5,000 USD；917 人参赛；类型 competition
-- **Underwater Vessel Noise Challenge by the French Embassy in South Africa**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2026-12-13T23:59:00.000Z（UTC）；奖金 $5,000 USD；1695 人参赛；类型 competition
-- **GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2026-12-14T04:59:00.000Z（UTC）；奖金 $40,000 USD；1209 人参赛；类型 competition
-- **TelcoRetrieve Challenge: Unlocking Telco Knowledge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2027-01-13T22:55:00.000Z（UTC）；奖金 €25,000 EUR；953 人参赛；类型 competition
-- **AI Agents for RAN Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2027-02-05T22:00:00.000Z（UTC）；奖金 €30,000 EUR；729 人参赛；类型 competition
-- **Green Rising Methane Innovation Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2027-02-14T12:00:00.000Z（UTC）；奖金 $10,000 USD；544 人参赛；类型 competition
-- **AMD Global Physical AI Behavioral Safety Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2027-02-14T23:59:00.000Z（UTC）；奖金 $10,000 USD；884 人参赛；类型 competition
-- **FarmEdge TinyML Challenge**（zindi）：Zindi 公开 API（/v1/competitions?status=open）：报名截止 2027-03-01T22:00:00.000Z（UTC）；奖金 $1,000 USD；123 人参赛；类型 competition
+- **2027 腾讯犀牛鸟精英人才计划**（curated）：2026 年 1 月 6 日发布、2 月 26 日申请截止；2027 年按 2 月底估计，具体以官网为准
+- **Google Summer of Code 2027**（curated）：2026 年贡献者申请期 3 月 16 日–3 月 31 日 18:00 UTC；2027 年按 3 月底估计，具体以官网 timeline 为准
+- **2027 科学探索奖**（curated）：2026 年第八届申报期 1 月 1 日–4 月 15 日 24 时（北京时间），官网 https://xplorerprize.org/；2027 年按往年惯例估计同为 1–4 月，具体以官网公告为准
+- **2027 达摩院青橙奖**（curated）：2024 年申报期为 4 月 28 日–6 月 28 日；官方说明报名通常在每年 6 月截止。2027 年按 6 月底估计，具体以官网为准
+- **2027 百度奖学金（第十四届）**（curated）：2026 年第十三届申报截止 2026-10-08 23:59（北京时间），官网 https://scholarship.baidu.com/；2027 年按 10 月上旬估计，具体以官网为准
+- **开源之夏 2027（OSPP）**（curated）：2026 年起改为全年开放：项目上线后即可申请，不设统一申请期；经典模式 3,500/5,000 元，领航模式 6,000/8,000/10,000 元（税前）。以官网当期规则为准
 
 </details>
 
@@ -167,7 +158,7 @@
 |---|---|---|---|---|---|
 | 2026-12-13 | 2 天 | [Red-Team AI Agents Into Breaking Their Rules](https://compete.parsewave.ai/starlight-arena) | 安全 | $50,000 | Parsewave / Independent |
 
-### 综合（42）
+### 综合（47）
 
 | 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|---|
@@ -211,8 +202,13 @@
 | 2027-02-06 | — | 57 天 | [AI Agents for RAN Challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge) | 综合 | €30,000 EUR | ITU |
 | 2027-02-14 | — | 65 天 | [Green Rising Methane Innovation Challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge) | 综合 | $10,000 USD | Zindi |
 | 2027-02-14 | — | 65 天 | [Minefesto 2K27](https://minefesto2k27.devfolio.co/) | 综合 | — | devfolio |
+| 2027-02-26 | — | 77 天 | [⚠️ 2027 腾讯犀牛鸟精英人才计划](https://ur.tencent.com/) | 综合 | 奖学金 + 一年校企双导师培养与访学（金额以当年公告为准） | 腾讯高校合作 |
 | 2027-03-02 | — | 81 天 | [FarmEdge TinyML Challenge](https://zindi.africa/competitions/farmedge-tinyml-challenge) | 综合 | $1,000 USD | ITU |
+| 2027-03-31 | — | 110 天 | [⚠️ Google Summer of Code 2027](https://summerofcode.withgoogle.com/) | 综合 | 按项目规模发放 stipend（近年约 $1,500–6,600） | Google Open Source |
 | 2027-03-31 | — | 110 天 | [⚠️ 2026—2027紫金奖·AIGC创意大赛](https://hd3.jstv.com/zijinaigc/register.html?utm_source=aibetas.com) | 综合 | 100万元 | 江苏省广播电视总台、南京江北新区管委会、抖音集团 |
+| 2027-04-15 | — | 125 天 | [⚠️ 2027 科学探索奖](https://xplorerprize.org/) | 综合 | 每人 300 万元（5 年，可自由支配），每年不超过 50 人 | 新基石科学基金会（腾讯公司资助） |
+| 2027-06-28 | — | 199 天 | [⚠️ 2027 达摩院青橙奖](https://damo.alibaba.com/damo-academy-young-fellow) | 综合 | 奖金 + 科研资源（近年约 100 万元/人，以官网为准） | 阿里巴巴达摩院 / 阿里公益 |
+| 2027-10-08 | — | 301 天 | [⚠️ 2027 百度奖学金（第十四届）](https://scholarship.baidu.com/) | 综合 | 20 万元科研奖金/人，评选 10 人 | 百度 |
 
 ### 在列表页出现、但来源未提供截止日
 
@@ -262,6 +258,13 @@
 | [Richter's Predictor: Modeling Earthquake Damage](https://www.drivendata.org/competitions/57/nepal-earthquake/) | 综合 | 列表页分区：Practice competitions |
 | [DengAI: Predicting Disease Spread](https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread/) | 综合 | 列表页分区：Practice competitions |
 
+**curated**：共 2 条
+
+| 赛事 | 方向 | 线索 |
+|---|---|---|
+| [第五届琶洲算法大赛](https://www.aicompetition-pz.com/) | 大模型 / Agent | 「2026 年，第五届大赛将以『真实场景、真实数据、真实转化』为牵引……五大赛道」；2026-05-06 启动，2026-10-09 报道报名队伍突破 10100 支。注意：「超级龙虾」赛题报名期为 2026-06-01~08-05，已截止 |
+| [开源之夏 2027（OSPP）](https://summer-ospp.ac.cn/) | 综合 | 2026 年起改为全年开放：项目上线后即可申请，不设统一申请期；经典模式 3,500/5,000 元，领航模式 6,000/8,000/10,000 元（税前）。以官网当期规则为准 |
+
 **aicrowd**：共 1 条
 
 | 赛事 | 方向 | 线索 |
@@ -273,12 +276,6 @@
 | 赛事 | 方向 | 线索 |
 |---|---|---|
 | [第二届高能缪子散射物理研讨会 · 开放科学问题](https://play.bohrium.com/competition/pku-muon-2026) | 科学智能 AI4S | play.bohrium.com /api/hackathon/seasons：status=active；赛期 2026-12-03 → 2027-12-31；rounds 1 轮；赛事卡类型「学术会议专题赛」；结束日期是一年后占位，按长期开放处理；官方接口，未提供奖金与名额 |
-
-**curated**：共 1 条
-
-| 赛事 | 方向 | 线索 |
-|---|---|---|
-| [第五届琶洲算法大赛](https://www.aicompetition-pz.com/) | 大模型 / Agent | 「2026 年，第五届大赛将以『真实场景、真实数据、真实转化』为牵引……五大赛道」；2026-05-06 启动，2026-10-09 报道报名队伍突破 10100 支。注意：「超级龙虾」赛题报名期为 2026-06-01~08-05，已截止 |
 
 **mlcontests**：共 1 条
 
@@ -318,23 +315,23 @@
 
 | 来源 | 状态 | 条数 | 耗时 | 说明 |
 |---|---|---|---|---|
-| Kaggle | ✅ 正常 | 766 | 3012 ms | 扫描 766 项 |
-| ML Contests | ✅ 正常 | 417 | 357 ms | 417 项（含已截止，按截止日过滤） |
-| Grand Challenge | ✅ 正常 | 264 | 2371 ms | API 返回 264 项 |
-| DataFountain | ✅ 正常 | 30 | 4783 ms | 列表页 30 条 + ID 递进探 8 个（1177–1184）补到 0 条 |
-| AIcrowd | ✅ 正常 | 18 | 996 ms | 列表页解析 18 条 |
-| CodaLab Competitions | ✅ 正常 | 379 | 3540 ms | 列表页解析 379 条 |
-| DrivenData | ✅ 正常 | 54 | 993 ms | 列表页解析 54 条 |
-| EvalAI | ✅ 正常 | 3 | 882 ms | present 18 / future 0（共 18 项，跳过 15 个 2099 占位日的常设 benchmark） |
-| Devfolio | ✅ 正常 | 4 | 1630 ms | 扫到 28 场，AI 相关 4 场（关键词过滤掉 24 场） |
-| TAIKAI | ✅ 正常 | 7 | 1468 ms | 列表 20 场，AI 相关 7 场（过滤掉 13 场） |
-| AIBetas 竞赛日历 | ✅ 正常 | 11 | 5615 ms | 竞赛日历 10 条 + 全部赛事列表补 1 条（聚合站转述，字段以官网为准） |
-| 我爱竞赛网 | ✅ 正常 | 24 | 6526 ms | 科技大赛 列表 26 条 / 抓详情 8 条；IT应用开发 列表 28 条 / 抓详情 8 条；创业大赛 列表 24 条 / 抓详情 8 条 |
-| 玻尔 Playground | ✅ 正常 | 6 | 1225 ms | 6 个公开赛季（在办 2，无固定截止 1）；接口不含奖金/名额 |
-| 大衍 AI4S | ✅ 正常 | 3 | 5817 ms | 3 场竞赛（活动页共 8 条，跳过会议/活动 5 条）；报名截止与提交截止分开存 |
-| Zindi | ✅ 正常 | 10 | 772 ms | 10 场在办（API 报 open_count=10）；奖金单位为平台原币种，队伍数只进 evidence |
-| lablab.ai | ✅ 正常 | 20 | 4599 ms | 列表 24 个，抓了 20 个详情页，成功 20 个 |
-| 人工维护清单 | ✅ 正常 | 25 | 0 ms | curated.json 25 条（其中 16 条是第三方转述，摘要里标 ⚠️） |
+| Kaggle | ✅ 正常 | 766 | 2980 ms | 扫描 766 项 |
+| ML Contests | ✅ 正常 | 417 | 418 ms | 417 项（含已截止，按截止日过滤） |
+| Grand Challenge | ✅ 正常 | 264 | 2579 ms | API 返回 264 项 |
+| DataFountain | ✅ 正常 | 30 | 17152 ms | 列表页 30 条 + ID 递进探 8 个（1177–1184）补到 0 条 |
+| AIcrowd | ✅ 正常 | 18 | 773 ms | 列表页解析 18 条 |
+| CodaLab Competitions | ✅ 正常 | 379 | 4073 ms | 列表页解析 379 条 |
+| DrivenData | ✅ 正常 | 54 | 1071 ms | 列表页解析 54 条 |
+| EvalAI | ✅ 正常 | 3 | 731 ms | present 18 / future 0（共 18 项，跳过 15 个 2099 占位日的常设 benchmark） |
+| Devfolio | ✅ 正常 | 4 | 1397 ms | 扫到 28 场，AI 相关 4 场（关键词过滤掉 24 场） |
+| TAIKAI | ✅ 正常 | 7 | 1024 ms | 列表 20 场，AI 相关 7 场（过滤掉 13 场） |
+| AIBetas 竞赛日历 | ✅ 正常 | 11 | 5464 ms | 竞赛日历 10 条 + 全部赛事列表补 1 条（聚合站转述，字段以官网为准） |
+| 我爱竞赛网 | ✅ 正常 | 24 | 7002 ms | 科技大赛 列表 26 条 / 抓详情 8 条；IT应用开发 列表 28 条 / 抓详情 8 条；创业大赛 列表 24 条 / 抓详情 8 条 |
+| 玻尔 Playground | ✅ 正常 | 6 | 1336 ms | 6 个公开赛季（在办 2，无固定截止 1）；接口不含奖金/名额 |
+| 大衍 AI4S | ✅ 正常 | 3 | 8006 ms | 3 场竞赛（活动页共 8 条，跳过会议/活动 5 条）；报名截止与提交截止分开存 |
+| Zindi | ✅ 正常 | 10 | 1079 ms | 10 场在办（API 报 open_count=10）；奖金单位为平台原币种，队伍数只进 evidence |
+| lablab.ai | ✅ 正常 | 20 | 2730 ms | 列表 24 个，抓了 20 个详情页，成功 20 个 |
+| 人工维护清单 | ✅ 正常 | 31 | 0 ms | curated.json 31 条（其中 21 条是第三方转述，摘要里标 ⚠️） |
 
 > 任何一个来源连续失败都要当成真问题处理：**不要以为「没新赛事」**，先看这张表。
 
