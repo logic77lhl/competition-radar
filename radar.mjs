@@ -126,6 +126,7 @@ for (const c of curated) {
     teams: c.teams ?? null,
     // 置信度只对人工条目有意义；自动来源的数据本身就是从官方接口/页面读的
     confidence: c.confidence || '',
+    kind: c.kind || 'competition',
     sourceUrl: c.sourceUrl || '',
   });
 }
@@ -214,7 +215,7 @@ for (const rec of [...bucket.openWithDeadline, ...bucket.openNoDeadline, ...buck
 // 天数已经在每行里标了颜色，紧的自然排前面（compareCertainty 的最后一档就是剩余天数）。
 const picksWindow = settings.picksWindowDays ?? 7;
 const picks = [...bucket.openWithDeadline]
-  .filter((r) => r.certainty && r.certainty.basis !== 'none')
+  .filter((r) => r.kind !== 'program' && r.certainty && r.certainty.basis !== 'none')
   .sort(compareCertainty)
   .slice(0, settings.picksMax ?? 30);
 
@@ -282,6 +283,7 @@ function upsert(rec, { closed = false } = {}) {
     status: closed ? 'closed' : rec.status,
     category: rec.category || prev.category,
     region: rec.region || prev.region,
+    kind: rec.kind || prev.kind || 'competition',
     confidence: rec.confidence || prev.confidence || '',
     tags: rec.tags?.length ? rec.tags : prev.tags || [],
     reminded: { ...(prev.reminded || {}) },
@@ -368,6 +370,7 @@ const slimRecord = (r) => ({
   source: r.source,
   category: r.category || 'general',
   region: r.region || '',
+  kind: r.kind || 'competition',
   prize: r.prize || '',
   prizeRank: r.prizeRank || 0,
   deadline: r.deadline || null,

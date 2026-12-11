@@ -337,6 +337,7 @@ const VIEWS = [
   { id: 'overview', label: '总览' },
   { id: 'daily', label: '每日日报' },
   { id: 'picks', label: '可捡清单', key: 'picks' },
+  { id: 'opportunities', label: '长期机会' },
   { id: 'soon', label: '临近截止', key: 'reminders' },
   { id: 'new', label: '新增赛事', key: 'newItems' },
   { id: 'open', label: '在办总表', key: 'open' },
@@ -437,6 +438,7 @@ function render() {
     if (v.key) n = `<span class="n">${d.items[v.key]?.length ?? 0}</span>`;
     else if (v.id === 'overview') n = `<span class="n">${c.open}</span>`;
     else if (v.id === 'daily') n = `<span class="n" title="${d.ladder[0]} 天内截止">${c.soon}</span>`;
+    else if (v.id === 'opportunities') n = `<span class="n">${(d.opportunities || []).length}</span>`;
     else if (v.id === 'health') n = `<span class="n">${c.healthOk}/${c.healthTotal}</span>`;
     else if (v.id === 'changes') n = `<span class="n">${d.items.justClosed.length + d.items.deadlineChanges.length + d.items.reopened.length}</span>`;
     return `<li><a data-view="${v.id}" class="${S.view === v.id ? 'on' : ''}">${v.label}${n}</a></li>`;
@@ -460,6 +462,7 @@ function render() {
   if (v === 'overview') renderOverview();
   else if (v === 'daily') renderDaily();
   else if (v === 'picks') renderPicks();
+  else if (v === 'opportunities') renderOpportunities();
   else if (v === 'soon') renderTable(d.items.reminders, { title: '临近截止', hint: `${d.ladder[0]} 天内到期`, sortable: true });
   else if (v === 'new') renderTable(d.items.newItems, { title: '新增赛事', hint: '台账里 firstSeen = 今天（当天首次出现，重跑不变）', sortable: true, empty: '今天没有首次出现的赛事 —— 不是采集失败（看「来源健康」）' });
   else if (v === 'open') renderTable(d.items.open, { title: '在办总表', hint: '按实际卡人的截止日升序', sortable: true, showFilters: true });
@@ -809,6 +812,7 @@ function renderPicks() {
 function renderPrizeOnly() {
   const all = S.data?.items?.open || [];
   const items = all
+    .filter((x) => x.kind !== 'program')
     .filter((x) => x.certainty && x.certainty.basis === 'none' && x.certainty.prizeCny > 0)
     .sort((a, b) => b.certainty.prizeCny - a.certainty.prizeCny)
     .slice(0, 40);
@@ -1010,6 +1014,48 @@ function renderWatch() {
     <table class="tbl"><thead><tr><th style="width:220px">站点</th><th>为什么抓不到</th><th></th></tr></thead><tbody>${rows}</tbody></table>
     <div class="foot">这里没列出赛事，不代表「这些平台没有比赛」——只是自动采集覆盖不到，需要你点进去看。</div>
   </div>`;
+}
+
+/* ── 长期机会 ── */
+const OPP_GROUP_HINT = {
+  '漏洞赏金': '按漏洞 / 众测项目结算，单个项目从几十到数万元不等',
+  '众包 / 标注': '按任务件数结算，门槛最低，耗时换钱',
+  '体验官 / MVP': '权益和资源为主，现金少，适合攒履历',
+  '开源赏金': '按 issue 结算，写代码换钱',
+};
+
+function renderOpportunities() {
+  const list = S.data.opportunities || [];
+  if (!list.length) {
+    document.getElementById('view').innerHTML = `<div class="box"><div class="pad"><div class="empty">
+      <div class="t">还没有配置长期机会</div><div>在 config.json 的 opportunities 里加条目</div></div></div></div>`;
+    return;
+  }
+  const groups = [];
+  for (const x of list) {
+    let g = groups.find((it) => it.name === (x.group || '其他'));
+    if (!g) { g = { name: x.group || '其他', rows: [] }; groups.push(g); }
+    g.rows.push(x);
+  }
+  const sections = groups.map((g) => `<div class="box">
+    <header><h3>${esc(g.name)}<span class="hint">${esc(OPP_GROUP_HINT[g.name] || '')}</span></h3><span class="grow"></span><span class="note">${g.rows.length} 个入口</span></header>
+    <table class="tbl"><thead><tr>
+      <th style="width:250px">入口</th><th>钱的形式</th><th style="width:220px">门槛</th><th style="width:80px">节奏</th><th style="width:96px"></th>
+    </tr></thead><tbody>${g.rows.map((x) => `<tr>
+      <td><div class="nm">${esc(x.name)}</div><div class="org">${esc(x.note || '')}</div></td>
+      <td class="org">${esc(x.money || '')}</td>
+      <td class="org">${esc(x.bar || '')}</td>
+      <td class="org">${esc(x.cadence || '')}</td>
+      <td>${safeUrl(x.url) ? `<a class="go" href="${esc(safeUrl(x.url))}" target="_blank" rel="noreferrer" style="color:var(--accent);text-decoration:none;font-size:12.5px">打开 ↗</a>` : '—'}</td>
+    </tr>`).join('')}</tbody></table>
+  </div>`).join('');
+
+  document.getElementById('view').innerHTML = `
+  <div class="lead">
+    这些<b>不是竞赛</b>：没有统一截止日，按件 / 按项目 / 滚动结算，所以不进「可捡清单」。
+    <div class="muted">年度奖、奖学金、开源之夏这类有固定窗口的，已经进「在办总表」，会按截止日提醒。金额与资格以官网为准。</div>
+  </div>
+  ${sections}`;
 }
 
 /* ── 抽屉：具体信息 ── */

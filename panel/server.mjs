@@ -73,6 +73,7 @@ function settings() {
     picksWindowDays: cfg.settings?.picksWindowDays ?? 7,
     picksMax: cfg.settings?.picksMax ?? 30,
     watchlist: cfg.watchlist || [],
+    opportunities: cfg.opportunities || [],
   };
 }
 
@@ -134,6 +135,7 @@ function normalise(raw, reg, today, labels) {
     sourceLabel: labels[source] || source,
     category: raw.category || r.category || 'general',
     categoryLabel: CATEGORY_LABEL[raw.category || r.category] || '综合',
+    kind: raw.kind || r.kind || 'competition',
     region: raw.region || r.region || '',
     prize: raw.prize || r.prize || '',
     prizeRank: prizeMagnitude(raw.prize || r.prize || ''),
@@ -292,7 +294,7 @@ function buildState() {
   //   2. daysLeft 是「看板当天」算的，导出里那份是采集当天算的，隔几天就会偏。
   // 只收「能算出单份奖金」的（basis !== 'none'），缺名额的不进这张表。
   buckets.picks = buckets.open
-    .filter((x) => x.certainty && x.certainty.basis !== 'none')
+    .filter((x) => x.kind !== 'program' && x.certainty && x.certainty.basis !== 'none')
     .sort(compareCertainty)
     .slice(0, st.picksMax ?? 30);
 
@@ -344,6 +346,7 @@ function buildState() {
     healthOk,
     healthTotal: health.length,
     watchlist,
+    opportunities: st.opportunities || [],
     history: history.slice(-30),
     expired,
     items: buckets,

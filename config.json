@@ -140,6 +140,117 @@
     }
   },
 
+  "opportunities": [
+    {
+      "group": "漏洞赏金",
+      "name": "补天漏洞响应平台",
+      "url": "https://www.butian.net/",
+      "money": "按漏洞等级现金奖励（几百到数万元/个）",
+      "bar": "会 Web / 二进制漏洞挖掘；需实名认证",
+      "cadence": "滚动",
+      "note": "腾讯安全运营，国内 SRC 项目多"
+    },
+    {
+      "group": "漏洞赏金",
+      "name": "漏洞盒子",
+      "url": "https://www.vulbox.com/",
+      "money": "漏洞赏金 + 众测项目现金",
+      "bar": "会渗透测试；需实名",
+      "cadence": "滚动",
+      "note": "国内众测与 SRC 平台"
+    },
+    {
+      "group": "漏洞赏金",
+      "name": "HackerOne",
+      "url": "https://www.hackerone.com/",
+      "money": "USD 赏金（按项目定，常见 $50–$10k+）",
+      "bar": "英文；通过平台/项目审核",
+      "cadence": "滚动",
+      "note": "国际漏洞赏金，项目最多"
+    },
+    {
+      "group": "漏洞赏金",
+      "name": "Bugcrowd",
+      "url": "https://www.bugcrowd.com/",
+      "money": "USD 赏金 + 众测",
+      "bar": "英文；需审核",
+      "cadence": "滚动",
+      "note": "国际众测平台"
+    },
+    {
+      "group": "众包 / 标注",
+      "name": "百度众测",
+      "url": "https://test.baidu.com/",
+      "money": "按任务/件计酬（现金）",
+      "bar": "低；实名 + 培训",
+      "cadence": "滚动",
+      "note": "数据标注、评测、体验任务"
+    },
+    {
+      "group": "众包 / 标注",
+      "name": "京东众智",
+      "url": "https://zznj.jd.com/",
+      "money": "数据标注 / 采集按件计酬",
+      "bar": "低；实名",
+      "cadence": "滚动",
+      "note": "图像、语音、文本标注任务"
+    },
+    {
+      "group": "体验官 / MVP",
+      "name": "腾讯云 TVP",
+      "url": "https://cloud.tencent.com/tvp",
+      "money": "权益、算力/课程资源、活动名额（非固定现金）",
+      "bar": "技术影响力；邀请/申请",
+      "cadence": "滚动",
+      "note": "腾讯云最具价值专家"
+    },
+    {
+      "group": "体验官 / MVP",
+      "name": "阿里云 MVP",
+      "url": "https://mvp.aliyun.com/",
+      "money": "权益、资源、礼品；少量现金激励",
+      "bar": "技术影响力；申请",
+      "cadence": "滚动",
+      "note": "阿里云最有价值专家"
+    },
+    {
+      "group": "体验官 / MVP",
+      "name": "华为云 MVP",
+      "url": "https://developer.huaweicloud.com/mvp",
+      "money": "权益、资源、活动",
+      "bar": "技术影响力；申请",
+      "cadence": "滚动",
+      "note": "华为云最有价值专家"
+    },
+    {
+      "group": "体验官 / MVP",
+      "name": "飞桨 PPDE",
+      "url": "https://www.paddlepaddle.org.cn/ppde",
+      "money": "权益、算力、活动资源",
+      "bar": "有飞桨项目/布道经历",
+      "cadence": "滚动",
+      "note": "飞桨开发者技术专家"
+    },
+    {
+      "group": "开源赏金",
+      "name": "Algora",
+      "url": "https://algora.io/",
+      "money": "USD 赏金（按 issue 结算）",
+      "bar": "会写代码；英文沟通",
+      "cadence": "滚动",
+      "note": "开源 issue 悬赏聚合"
+    },
+    {
+      "group": "开源赏金",
+      "name": "IssueHunt",
+      "url": "https://issuehunt.io/",
+      "money": "按 issue 赏金",
+      "bar": "会写代码",
+      "cadence": "滚动",
+      "note": "开源项目 issue 悬赏"
+    }
+  ],
+
   "watchlist": [
     { "name": "阿里云天池", "url": "https://tianchi.aliyun.com/competition/gameList/activeList", "note": "赛事列表为前端渲染，脚本抓不到正文，需人工/浏览器查看" },
     { "name": "科大讯飞 AI 开发者大赛", "url": "https://challenge.xfyun.cn/", "note": "前端渲染（Next.js），赛题明细不在 HTML 里" },
