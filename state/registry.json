@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:07:48.415Z",
+  "updatedAt": "2026-12-11T04:13:39.160Z",
   "items": {
     "curated:kesuan-zhyao-2026": {
       "id": "curated:kesuan-zhyao-2026",
@@ -45383,6 +45383,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45411,6 +45412,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45439,6 +45441,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45467,6 +45470,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45495,6 +45499,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45549,6 +45554,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45577,6 +45583,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45659,6 +45666,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -45789,6 +45797,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -46415,6 +46424,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47221,6 +47231,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47305,6 +47316,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47333,6 +47345,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47449,6 +47462,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47588,6 +47602,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47640,6 +47655,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47848,6 +47864,7 @@
       ],
       "reminded": {
         "2026-12-12": [
+          3,
           1
         ]
       },
@@ -47928,6 +47945,268 @@
       ],
       "reminded": {},
       "closedReported": true
+    },
+    "zindi:dischem-product-data-entichment-challenge": {
+      "id": "zindi:dischem-product-data-entichment-challenge",
+      "source": "zindi",
+      "name": "Dis-Chem Product Data Enrichment Challenge",
+      "url": "https://zindi.africa/competitions/dischem-product-data-entichment-challenge",
+      "organizer": "Zindi",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-14",
+      "regDeadline": null,
+      "effectiveDeadline": "2026-12-14",
+      "deadlineIsReg": false,
+      "prize": "$5,000 USD",
+      "status": "open",
+      "category": "general",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2026-12-14": [
+          3
+        ]
+      },
+      "closedReported": false
+    },
+    "zindi:hotosm-african-highway-segmentation": {
+      "id": "zindi:hotosm-african-highway-segmentation",
+      "source": "zindi",
+      "name": "HOTOSM African Highway Segmentation Challenge",
+      "url": "https://zindi.africa/competitions/hotosm-african-highway-segmentation",
+      "organizer": "Zindi",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-14",
+      "regDeadline": null,
+      "effectiveDeadline": "2026-12-14",
+      "deadlineIsReg": false,
+      "prize": "$2,500 USD",
+      "status": "open",
+      "category": "cv",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2026-12-14": [
+          3
+        ]
+      },
+      "closedReported": false
+    },
+    "zindi:frugal-tonal-asr-challenge-for-fongbe": {
+      "id": "zindi:frugal-tonal-asr-challenge-for-fongbe",
+      "source": "zindi",
+      "name": "BENIN Fongbe Tonal ASR Challenge",
+      "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
+      "organizer": "Zindi",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-14",
+      "regDeadline": null,
+      "effectiveDeadline": "2026-12-14",
+      "deadlineIsReg": false,
+      "prize": "$5,000 USD",
+      "status": "open",
+      "category": "llm-agent",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2026-12-14": [
+          3
+        ]
+      },
+      "closedReported": false
+    },
+    "zindi:french-embassy-underwater-vessel-noise-challenge": {
+      "id": "zindi:french-embassy-underwater-vessel-noise-challenge",
+      "source": "zindi",
+      "name": "Underwater Vessel Noise Challenge by the French Embassy in South Africa",
+      "url": "https://zindi.africa/competitions/french-embassy-underwater-vessel-noise-challenge",
+      "organizer": "Zindi",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-14",
+      "regDeadline": null,
+      "effectiveDeadline": "2026-12-14",
+      "deadlineIsReg": false,
+      "prize": "$5,000 USD",
+      "status": "open",
+      "category": "general",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2026-12-14": [
+          3
+        ]
+      },
+      "closedReported": false
+    },
+    "zindi:GenAI-for-Good-Challenge": {
+      "id": "zindi:GenAI-for-Good-Challenge",
+      "source": "zindi",
+      "name": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
+      "url": "https://zindi.africa/competitions/GenAI-for-Good-Challenge",
+      "organizer": "IEEE Humanitarian Technologies x UNDP",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2026-12-14",
+      "regDeadline": null,
+      "effectiveDeadline": "2026-12-14",
+      "deadlineIsReg": false,
+      "prize": "$40,000 USD",
+      "status": "open",
+      "category": "llm-agent",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2026-12-14": [
+          3
+        ]
+      },
+      "closedReported": false
+    },
+    "zindi:telcoretrieve-challenge-unlocking-telco-knowledge": {
+      "id": "zindi:telcoretrieve-challenge-unlocking-telco-knowledge",
+      "source": "zindi",
+      "name": "TelcoRetrieve Challenge: Unlocking Telco Knowledge",
+      "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+      "organizer": "ITU",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2027-01-14",
+      "regDeadline": "2027-01-07",
+      "effectiveDeadline": "2027-01-07",
+      "deadlineIsReg": true,
+      "prize": "€25,000 EUR",
+      "status": "open",
+      "category": "general",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2027-01-07": [
+          30
+        ]
+      },
+      "closedReported": false
+    },
+    "zindi:ai-agents-for-ran-challenge": {
+      "id": "zindi:ai-agents-for-ran-challenge",
+      "source": "zindi",
+      "name": "AI Agents for RAN Challenge",
+      "url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+      "organizer": "ITU",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2027-02-06",
+      "regDeadline": null,
+      "effectiveDeadline": "2027-02-06",
+      "deadlineIsReg": false,
+      "prize": "€30,000 EUR",
+      "status": "open",
+      "category": "general",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2027-02-06": []
+      },
+      "closedReported": false
+    },
+    "zindi:green-rising-methane-innovation-challenge": {
+      "id": "zindi:green-rising-methane-innovation-challenge",
+      "source": "zindi",
+      "name": "Green Rising Methane Innovation Challenge",
+      "url": "https://zindi.africa/competitions/green-rising-methane-innovation-challenge",
+      "organizer": "Zindi",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2027-02-14",
+      "regDeadline": null,
+      "effectiveDeadline": "2027-02-14",
+      "deadlineIsReg": false,
+      "prize": "$10,000 USD",
+      "status": "open",
+      "category": "general",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2027-02-14": []
+      },
+      "closedReported": false
+    },
+    "zindi:amd-global-physical-ai-safety-challenge": {
+      "id": "zindi:amd-global-physical-ai-safety-challenge",
+      "source": "zindi",
+      "name": "AMD Global Physical AI Behavioral Safety Challenge",
+      "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
+      "organizer": "Zindi",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2027-02-15",
+      "regDeadline": null,
+      "effectiveDeadline": "2027-02-15",
+      "deadlineIsReg": false,
+      "prize": "$10,000 USD",
+      "status": "open",
+      "category": "ai4s",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2027-02-15": []
+      },
+      "closedReported": false
+    },
+    "zindi:farmedge-tinyml-challenge": {
+      "id": "zindi:farmedge-tinyml-challenge",
+      "source": "zindi",
+      "name": "FarmEdge TinyML Challenge",
+      "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+      "organizer": "ITU",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "deadline": "2027-03-02",
+      "regDeadline": null,
+      "effectiveDeadline": "2027-03-02",
+      "deadlineIsReg": false,
+      "prize": "$1,000 USD",
+      "status": "open",
+      "category": "general",
+      "region": "intl",
+      "confidence": "",
+      "tags": [
+        "competition"
+      ],
+      "reminded": {
+        "2027-03-02": []
+      },
+      "closedReported": false
     }
   }
 }
