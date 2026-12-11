@@ -379,5 +379,20 @@
     "verifiedAt": "2026-11-18",
     "confidence": "部分核实（公众号原文，奖项名额未核实）",
     "sourceUrl": "https://mp.weixin.qq.com/s/RWYy-V35z5Tf4vBEX8sxFg"
+  },
+  {
+    "id": "curated:bohrium-ai-product-december-2026",
+    "name": "玻尔 AI 产品挑战赛 · 12月赛",
+    "organizer": "玻尔 Bohrium（深势科技）",
+    "domain": "科研场景 AI 应用：检索 / 阅读 / 写作 / 文献库 / 科研 / 审稿 / 分析 / 绘图 8 个赛道",
+    "deadline": "2027-01-01",
+    "status": "open",
+    "url": "https://play.bohrium.com/competition/2026-12",
+    "region": "cn",
+    "tags": ["ai4s", "agent", "weekly"],
+    "evidence": "play.bohrium.com 前端期次配置（2026-12-11 抓取）：slug=2026-12，label「12月赛」，startAt 2026-12-02T21:00+08:00 / endAt 2027-01-01T00:00+08:00；赛道 key：search / reading / writing / library / research / review / analysis / graphics；平台规则「每周五开启计分轮，24 小时内提交有效，得分累加进赛季总分」。期次数据写死在前端 bundle，没有 API，奖金与名额未核实",
+    "verifiedAt": "2026-12-11",
+    "confidence": "部分核实（前端期次配置，奖金/名额未核实）",
+    "sourceUrl": "https://play.bohrium.com/competition/2026-12"
   }
 ]

@@ -103,6 +103,13 @@
       "home": "https://www.52jingsai.com/bisai/keji/keji/",
       "note": "国内最大的高校/社会竞赛聚合站。只取科技大赛 / IT应用开发 / 创业大赛三个栏目。列表页只有标题，**截止日在详情页正文**（「报名截止时间：2026年11月5日」），所以每栏目抓前 8 条详情，并发 3。"
     },
+    "bohrium": {
+      "enabled": true,
+      "label": "玻尔 Playground",
+      "region": "cn",
+      "home": "https://play.bohrium.com/",
+      "note": "玻尔（深势科技）Agentic Science 平台，有公开 JSON API：/api/hackathon/seasons 给赛季起止与 rounds，/api/contests 给已登记的赛事卡（简介/类型）。**hackathon origin 的 180+ 条是赛季内的题，不是赛事**，只按 season 收。接口不返回奖金与名额；周赛（bohr-product）期次在前端写死，走 curated.json。"
+    },
     "lablab": {
       "enabled": true,
       "label": "lablab.ai",
