@@ -1,10 +1,10 @@
-# 参赛机会雷达 · 2026-12-17
+# 参赛机会雷达 · 2026-12-18
 
-> 采集时间 2026-12-17 06:51:20Z，耗时 15.3s。本次共 1893 条记录，其中在办且有截止日 50 条、新增 1 条、临近截止提醒 13 条。
+> 采集时间 2026-12-18 06:10:06Z，耗时 12.1s。本次共 1900 条记录，其中在办且有截止日 57 条、新增 1 条、临近截止提醒 7 条。
 
-**一句话**：发现 1 个此前没见过的赛事；有 13 个截止日在 30 天内。
+**一句话**：发现 1 个此前没见过的赛事；有 7 个截止日在 30 天内。
 
-> 已合并 143 条跨来源重复记录（同一赛事同时出现在多个平台）。
+> 已合并 144 条跨来源重复记录（同一赛事同时出现在多个平台）。
 
 > 日期一律是**北京时间**。「截止」列取「报名截止 / 提交截止」里**更早的那个** —— 标 `(报名)` 表示真正卡人的是报名截止，错过后面的提交截止就没意义了。
 
@@ -17,63 +17,65 @@
 
 | 档 | 赛事 | 单份奖金 | 名额 | 剩余 | 依据 |
 |---|---|---|---|---|---|
-| S | [⚠️ 2026—2027紫金奖·AIGC创意大赛](https://hd3.jstv.com/zijinaigc/register.html?utm_source=aibetas.com) | ¥50,000 | — | 104 天 | 单份奖金 ¥50,000 |
-| C | [第七届“白鹭杯”海峡工业设计大奖赛](https://www.52jingsai.com/article-24236-1.html) | ¥1 | — | 73 天 | 单份奖金 ¥1 |
+| S | [⚠️ 2026—2027紫金奖·AIGC创意大赛](https://hd3.jstv.com/zijinaigc/register.html?utm_source=aibetas.com) | ¥50,000 | — | 103 天 | 单份奖金 ¥50,000 |
+| C | [第七届“白鹭杯”海峡工业设计大奖赛](https://www.52jingsai.com/article-24236-1.html) | ¥1 | — | 72 天 | 单份奖金 ¥1 |
 
 ### 有奖金，但缺名额信息（不评分）
 
 | 总奖金 | 赛事 | 剩余 | 来源 |
 |---|---|---|---|
-| ¥2,880,000 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | 20 天 | kaggle |
-| ¥1,080,000 | [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | 28 天 | kaggle |
-| ¥720,000 | [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | 21 天 | kaggle |
-| ¥500,000 | [⚠️ OpenLET 具身智能挑战赛](https://tianchi.aliyun.com/competition/entrance/532515) | 14 天 | curated |
-| ¥500,000 | [⚠️ FlovaAI×HappyWan×阿里云AI视频创作大赛](https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026) | 14 天 | aibetas |
-| ¥374,400 | [Predict Cross-sectional Equity Returns](https://hub.crunchdao.com/competitions/datacrunch-2) | 14 天 | mlcontests |
-| ¥360,000 | [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 21 天 | kaggle |
-| ¥360,000 | [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026) | 36 天 | kaggle |
-| ¥360,000 | [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) | 68 天 | kaggle |
-| ¥360,000 | [PetFinder.my - AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | 74 天 | kaggle |
-| ¥360,000 | [Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares) | 207 天 | kaggle |
-| ¥234,000 | [AI Agents for RAN Challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge) | 51 天 | zindi |
-| ¥195,000 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) | 21 天 | zindi |
-| ¥194,400 | [MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI](https://www.aphp-data-challenges.org/en/myocardia) | 104 天 | mlcontests |
-| ¥100,000 | [⚠️ 2026 AIGC和氏璧奖短视频创作大赛](https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026) | 11 天 | aibetas |
-| ¥72,000 | [Green Rising Methane Innovation Challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge) | 59 天 | zindi |
-| ¥72,000 | [AMD Global Physical AI Behavioral Safety Challenge](https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge) | 60 天 | zindi |
-| ¥50,000 | [⚠️ 创意无界·AI影视创作大赛](https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026) | 7 天 | aibetas |
-| ¥42,000 | [⚠️ 腾讯设计Ardot「救救我的AI味儿」改造大赛](https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026) | 3 天 | aibetas |
-| ¥30,000 | [⚠️ TRAE AI全国大学生创造力大赛](https://www.aibetas.com/aigc_events/trae-university-creativity-2026) | 8 天 | aibetas |
+| ¥2,880,000 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | 19 天 | kaggle |
+| ¥1,080,000 | [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | 27 天 | kaggle |
+| ¥720,000 | [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | 20 天 | kaggle |
+| ¥500,000 | [⚠️ OpenLET 具身智能挑战赛](https://tianchi.aliyun.com/competition/entrance/532515) | 13 天 | curated |
+| ¥500,000 | [⚠️ FlovaAI×HappyWan×阿里云AI视频创作大赛](https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026) | 13 天 | aibetas |
+| ¥374,400 | [Predict Cross-sectional Equity Returns](https://hub.crunchdao.com/competitions/datacrunch-2) | 13 天 | mlcontests |
+| ¥360,000 | [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 20 天 | kaggle |
+| ¥360,000 | [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026) | 35 天 | kaggle |
+| ¥360,000 | [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) | 67 天 | kaggle |
+| ¥360,000 | [PetFinder.my - AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | 73 天 | kaggle |
+| ¥360,000 | [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer) | 84 天 | kaggle |
+| ¥360,000 | [Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares) | 206 天 | kaggle |
+| ¥234,000 | [AI Agents for RAN Challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge) | 50 天 | zindi |
+| ¥195,000 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) | 20 天 | zindi |
+| ¥194,400 | [MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI](https://www.aphp-data-challenges.org/en/myocardia) | 103 天 | mlcontests |
+| ¥100,000 | [⚠️ 2026 AIGC和氏璧奖短视频创作大赛](https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026) | 10 天 | aibetas |
+| ¥72,000 | [Green Rising Methane Innovation Challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge) | 58 天 | zindi |
+| ¥72,000 | [AMD Global Physical AI Behavioral Safety Challenge](https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge) | 59 天 | zindi |
+| ¥50,000 | [⚠️ 创意无界·AI影视创作大赛](https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026) | 6 天 | aibetas |
+| ¥42,000 | [⚠️ 腾讯设计Ardot「救救我的AI味儿」改造大赛](https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026) | 2 天 | aibetas |
 
 ## 一、临近截止（该动手了）
 
 | 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|
-| 2026-12-20 | 3 天 | [PRISMA Challenge](https://prisma24.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-20 | 3 天 | [⚠️ 腾讯设计Ardot「救救我的AI味儿」改造大赛](https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026) | 综合 | 4.2万元奖金 | aibetas |
-| 2026-12-24 | 7 天 | [⚠️ 创意无界·AI影视创作大赛](https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026) | 综合 | 最高5万元 | aibetas |
-| 2026-12-31 | 14 天 | [⚠️ OpenLET 具身智能挑战赛](https://tianchi.aliyun.com/competition/entrance/532515) | 强化学习 / 机器人 | ￥500,000 | 阿里云天池 |
-| 2026-12-31 | 14 天 | [⚠️ 知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解](https://tianchi.aliyun.com/competition/entrance/532510) | 大模型 / Agent | ￥20,000 | 知乎知学堂 × 阿里云天池 |
-| 2026-12-31 | 14 天 | [Ischemic Stroke Lesion Segmentation Challenge 2024](https://isles-24.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-31 | 14 天 | [Lung Nodule Volumetry 2026 Challenge](https://lunovo26.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-31 | 14 天 | [TopBrain Segmentation Challenge Version 2](https://topbrain2026.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-31 | 14 天 | [Predict Cross-sectional Equity Returns](https://hub.crunchdao.com/competitions/datacrunch-2) | 综合 | $52,000 | Crunch Capital / CrunchDAO |
-| 2026-12-31 | 14 天 | [⚠️ 首届江苏省消防宣传AIGC短视频创作大赛](https://www.aibetas.com/aigc_events/jiangsu-fire-aigc-video-competition-2026) | 综合 | — | aibetas |
-| 2026-12-31 | 14 天 | [⚠️ FlovaAI×HappyWan×阿里云AI视频创作大赛](https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026) | 综合 | 50万元 | aibetas |
-| 2026-12-31 | 14 天 | [⚠️ 2026镇江首届AIGC视频创作大赛](https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026) | 综合 | 最高1.5万元 | aibetas |
-| 2026-12-31 | 14 天 | [⚠️ “用AI讲好潍坊故事”潍坊AIGC创意视频大赛](https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026) | 综合 | — | aibetas |
+| 2026-12-25 | 7 天 | [⚠️ 周深《生如歌》AIMV创作大赛](https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026) | 综合 | — | aibetas |
+| 2026-12-25 | 7 天 | [⚠️ TRAE AI全国大学生创造力大赛](https://www.aibetas.com/aigc_events/trae-university-creativity-2026) | 综合 | 最高3万元 | aibetas |
+| 2027-01-01 | 14 天 | [⚠️ 玻尔 AI 产品挑战赛 · 12月赛](https://play.bohrium.com/competition/2026-12) | 科学智能 AI4S | — | 玻尔 Bohrium（深势科技） |
+| 2027-01-01 | 14 天 | [Predicting Employee Attrition](https://www.kaggle.com/competitions/playground-series-s6e12) | 综合 | 实物奖品 (SWAG) | Kaggle |
+| 2027-01-10 | 23 天 | [SKYVEX'27](https://skyvex.devfolio.co/) | 综合 | — | devfolio |
+| 2027-01-16 | 29 天 | [Techacks 5.0](https://techacks05.devfolio.co/) | 综合 | — | devfolio |
+| 2027-01-17 | 30 天 | [Light My Cells 2 : Transmitted Light to Fluorescence Challenge](https://lightmycells2.grand-challenge.org/) | 科学智能 AI4S | — | Grand Challenge / MICCAI 社区 |
 
 ## 二、新增赛事（首次出现在雷达里）
 
-| 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
-|---|---|---|---|---|---|
-| — | — | [2026“青山杯”工业绿色低碳创新大赛](https://www.52jingsai.com/article-24270-1.html) | 综合 | — | jingsai |
+| 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
+|---|---|---|---|---|---|---|
+| 2027-03-12 (报名) | 2027-03-19 | 84 天 | [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer) | 医疗健康 | USD 50,000 | Novartis |
 
 <details><summary>新增条目的取证线索</summary>
 
-- **2026“青山杯”工业绿色低碳创新大赛**（jingsai）：我爱竞赛网 · 科技大赛 列表 + 详情页（正文没写报名截止）
+- **Novartis - Breast Cancer Progression Prediction**（kaggle）：541 支队伍 · healthcare/medicine/tabular/cancer/custom metric
 
 </details>
+
+## 三、变更与状态切换
+
+**截止日变更**
+
+| 赛事 | 原截止 | 现截止 |
+|---|---|---|
+| [SKYVEX'27](https://skyvex.devfolio.co/) | 2026-12-29 | 2027-01-10 |
 
 ## 在办赛事总表（按截止日升序）
 
@@ -81,76 +83,83 @@
 
 | 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|---|
-| 2026-12-30 (报名) | 2027-01-25 | 13 天 | [「从原子到星系」AI4S 科学智能体后训练挑战赛](https://rsi-judge.115.zone/#/c/ai4s-2026/register) | 科学智能 AI4S | — | 情感机器 \| 腾讯云 \| 大衍AI4S社区 \| 他山科学智能社区 |
-| 2027-01-01 | — | 15 天 | [⚠️ 玻尔 AI 产品挑战赛 · 12月赛](https://play.bohrium.com/competition/2026-12) | 科学智能 AI4S | — | 玻尔 Bohrium（深势科技） |
-| 2027-01-06 | — | 20 天 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | 科学智能 AI4S | USD 400,000 | Google |
-| 2027-01-14 (报名) | 2027-01-21 | 28 天 | [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | 科学智能 AI4S | USD 150,000 | Google Quantum AI |
-| 2027-01-17 | — | 31 天 | [Light My Cells 2 : Transmitted Light to Fluorescence Challenge](https://lightmycells2.grand-challenge.org/) | 科学智能 AI4S | — | Grand Challenge / MICCAI 社区 |
-| 2027-02-01 | — | 46 天 | [科学骑士大师赛](https://play.bohrium.com/challenges?origin=hackathon&season=s4) | 科学智能 AI4S | — | 玻尔 Bohrium（深势科技） |
-| 2027-02-15 | — | 60 天 | [AMD Global Physical AI Behavioral Safety Challenge](https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge) | 科学智能 AI4S | $10,000 USD | Zindi |
-| 2027-02-17 | — | 62 天 | [Predict Cognitive Outcomes from Digital Clock Drawings](https://www.synapse.org/Synapse:syn68634259/wiki/633407) | 科学智能 AI4S | — | Sage Bionetworks / Synapse |
-| 2027-02-23 (报名) | 2027-03-02 | 68 天 | [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) | 科学智能 AI4S | USD 50,000 | GARC (Generalist Agent Research Collective) |
+| 2026-12-30 (报名) | 2027-01-25 | 12 天 | [「从原子到星系」AI4S 科学智能体后训练挑战赛](https://rsi-judge.115.zone/#/c/ai4s-2026/register) | 科学智能 AI4S | — | 情感机器 \| 腾讯云 \| 大衍AI4S社区 \| 他山科学智能社区 |
+| 2027-01-01 | — | 14 天 | [⚠️ 玻尔 AI 产品挑战赛 · 12月赛](https://play.bohrium.com/competition/2026-12) | 科学智能 AI4S | — | 玻尔 Bohrium（深势科技） |
+| 2027-01-06 | — | 19 天 | [Google - Agent Harness on Physical-Engineering's Last Exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | 科学智能 AI4S | USD 400,000 | Google |
+| 2027-01-14 (报名) | 2027-01-21 | 27 天 | [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | 科学智能 AI4S | USD 150,000 | Google Quantum AI |
+| 2027-01-17 | — | 30 天 | [Light My Cells 2 : Transmitted Light to Fluorescence Challenge](https://lightmycells2.grand-challenge.org/) | 科学智能 AI4S | — | Grand Challenge / MICCAI 社区 |
+| 2027-02-01 | — | 45 天 | [科学骑士大师赛](https://play.bohrium.com/challenges?origin=hackathon&season=s4) | 科学智能 AI4S | — | 玻尔 Bohrium（深势科技） |
+| 2027-02-15 | — | 59 天 | [AMD Global Physical AI Behavioral Safety Challenge](https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge) | 科学智能 AI4S | $10,000 USD | Zindi |
+| 2027-02-17 | — | 61 天 | [Predict Cognitive Outcomes from Digital Clock Drawings](https://www.synapse.org/Synapse:syn68634259/wiki/633407) | 科学智能 AI4S | — | Sage Bionetworks / Synapse |
+| 2027-02-23 (报名) | 2027-03-02 | 67 天 | [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) | 科学智能 AI4S | USD 50,000 | GARC (Generalist Agent Research Collective) |
 
-### 医疗健康（8）
+### 医疗健康（9）
 
-| 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
-|---|---|---|---|---|---|
-| 2026-12-20 | 3 天 | [PRISMA Challenge](https://prisma24.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-30 | 13 天 | [TrackRad: Real-time tumor tracking for MRI-guided radiotherapy](https://trackrad2025.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-31 | 14 天 | [Ischemic Stroke Lesion Segmentation Challenge 2024](https://isles-24.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-31 | 14 天 | [Lung Nodule Volumetry 2026 Challenge](https://lunovo26.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2026-12-31 | 14 天 | [TopBrain Segmentation Challenge Version 2](https://topbrain2026.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2027-02-15 | 60 天 | [Cone-beam CT reconstruction for radiation therapy challenge](https://cobra2026.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2027-03-31 | 104 天 | [MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI](https://www.aphp-data-challenges.org/en/myocardia) | 医疗健康 | $27,000 | MIRACL.ai (AP-HP), Health Data Hub / Independent |
-| 2027-04-13 | 117 天 | [PANTHER Challenge](https://panther.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
+|---|---|---|---|---|---|---|
+| 2026-12-20 | — | 2 天 | [PRISMA Challenge](https://prisma24.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2026-12-30 | — | 12 天 | [TrackRad: Real-time tumor tracking for MRI-guided radiotherapy](https://trackrad2025.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2026-12-31 | — | 13 天 | [Ischemic Stroke Lesion Segmentation Challenge 2024](https://isles-24.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2026-12-31 | — | 13 天 | [Lung Nodule Volumetry 2026 Challenge](https://lunovo26.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2026-12-31 | — | 13 天 | [TopBrain Segmentation Challenge Version 2](https://topbrain2026.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2027-02-15 | — | 59 天 | [Cone-beam CT reconstruction for radiation therapy challenge](https://cobra2026.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2027-03-12 (报名) | 2027-03-19 | 84 天 | [Novartis - Breast Cancer Progression Prediction](https://www.kaggle.com/competitions/novartis-breastcancer) | 医疗健康 | USD 50,000 | Novartis |
+| 2027-03-31 | — | 103 天 | [MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI](https://www.aphp-data-challenges.org/en/myocardia) | 医疗健康 | $27,000 | MIRACL.ai (AP-HP), Health Data Hub / Independent |
+| 2027-04-13 | — | 116 天 | [PANTHER Challenge](https://panther.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
 
 ### 大模型 / Agent（4）
 
 | 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|---|
-| 2026-12-31 | — | 14 天 | [⚠️ 知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解](https://tianchi.aliyun.com/competition/entrance/532510) | 大模型 / Agent | ￥20,000 | 知乎知学堂 × 阿里云天池 |
-| 2027-01-02 (报名) | 2027-01-09 | 16 天 | [The Pokémon Company - PTCG AI Battle Challenge Playground](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 大模型 / Agent | 实物奖品 (SWAG) | The Pokémon Company - PTCGABC Team |
-| 2027-01-07 (报名) | 2027-01-15 | 21 天 | [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 大模型 / Agent | USD 50,000 | Kaggle |
-| 2027-05-24 | — | 158 天 | [⚠️ CCL25-Eval 任务2：第三届汉语框架语义解析评测（打榜赛）](https://tianchi.aliyun.com/competition/entrance/532338) | 大模型 / Agent | ￥5,000 | 中国计算语言学大会（CCL）× 阿里云天池 |
+| 2026-12-31 | — | 13 天 | [⚠️ 知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解](https://tianchi.aliyun.com/competition/entrance/532510) | 大模型 / Agent | ￥20,000 | 知乎知学堂 × 阿里云天池 |
+| 2027-01-02 (报名) | 2027-01-09 | 15 天 | [The Pokémon Company - PTCG AI Battle Challenge Playground](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 大模型 / Agent | 实物奖品 (SWAG) | The Pokémon Company - PTCGABC Team |
+| 2027-01-07 (报名) | 2027-01-15 | 20 天 | [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 大模型 / Agent | USD 50,000 | Kaggle |
+| 2027-05-24 | — | 157 天 | [⚠️ CCL25-Eval 任务2：第三届汉语框架语义解析评测（打榜赛）](https://tianchi.aliyun.com/competition/entrance/532338) | 大模型 / Agent | ￥5,000 | 中国计算语言学大会（CCL）× 阿里云天池 |
 
 ### 强化学习 / 机器人（4）
 
 | 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|---|
-| 2026-12-31 | — | 14 天 | [⚠️ OpenLET 具身智能挑战赛](https://tianchi.aliyun.com/competition/entrance/532515) | 强化学习 / 机器人 | ￥500,000 | 阿里云天池 |
-| 2027-01-07 | — | 21 天 | [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | 强化学习 / 机器人 | USD 100,000 | The National Football League |
-| 2027-01-22 (报名) | 2027-01-29 | 36 天 | [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026) | 强化学习 / 机器人 | USD 50,000 | Kaggle |
-| 2027-07-12 (报名) | 2027-07-19 | 207 天 | [Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares) | 强化学习 / 机器人 | USD 50,000 | Kaggle |
+| 2026-12-31 | — | 13 天 | [⚠️ OpenLET 具身智能挑战赛](https://tianchi.aliyun.com/competition/entrance/532515) | 强化学习 / 机器人 | ￥500,000 | 阿里云天池 |
+| 2027-01-07 | — | 20 天 | [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | 强化学习 / 机器人 | USD 100,000 | The National Football League |
+| 2027-01-22 (报名) | 2027-01-29 | 35 天 | [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026) | 强化学习 / 机器人 | USD 50,000 | Kaggle |
+| 2027-07-12 (报名) | 2027-07-19 | 206 天 | [Squares in Squares](https://www.kaggle.com/competitions/squares-in-squares) | 强化学习 / 机器人 | USD 50,000 | Kaggle |
 
-### 综合（25）
+### 综合（31）
 
 | 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|---|
-| 2026-12-20 | — | 3 天 | [⚠️ 腾讯设计Ardot「救救我的AI味儿」改造大赛](https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026) | 综合 | 4.2万元奖金 | aibetas |
-| 2026-12-24 | — | 7 天 | [⚠️ 创意无界·AI影视创作大赛](https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026) | 综合 | 最高5万元 | aibetas |
-| 2026-12-25 | — | 8 天 | [⚠️ 周深《生如歌》AIMV创作大赛](https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026) | 综合 | — | aibetas |
-| 2026-12-25 | — | 8 天 | [⚠️ TRAE AI全国大学生创造力大赛](https://www.aibetas.com/aigc_events/trae-university-creativity-2026) | 综合 | 最高3万元 | aibetas |
-| 2026-12-28 | — | 11 天 | [⚠️ 2026 AIGC和氏璧奖短视频创作大赛](https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026) | 综合 | 10万元 | aibetas |
-| 2026-12-30 | — | 13 天 | [⚠️ 大众创享·诗意读城](https://www.aibetas.com/aigc_events/697) | 综合 | — | aibetas |
-| 2026-12-31 | — | 14 天 | [Predict Cross-sectional Equity Returns](https://hub.crunchdao.com/competitions/datacrunch-2) | 综合 | $52,000 | Crunch Capital / CrunchDAO |
-| 2026-12-31 | — | 14 天 | [⚠️ 首届江苏省消防宣传AIGC短视频创作大赛](https://www.aibetas.com/aigc_events/jiangsu-fire-aigc-video-competition-2026) | 综合 | — | aibetas |
-| 2026-12-31 | — | 14 天 | [⚠️ FlovaAI×HappyWan×阿里云AI视频创作大赛](https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026) | 综合 | 50万元 | aibetas |
-| 2026-12-31 | — | 14 天 | [⚠️ 2026镇江首届AIGC视频创作大赛](https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026) | 综合 | 最高1.5万元 | aibetas |
-| 2026-12-31 | — | 14 天 | [⚠️ “用AI讲好潍坊故事”潍坊AIGC创意视频大赛](https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026) | 综合 | — | aibetas |
-| 2027-01-01 | — | 15 天 | [Predicting Employee Attrition](https://www.kaggle.com/competitions/playground-series-s6e12) | 综合 | 实物奖品 (SWAG) | Kaggle |
-| 2027-01-07 (报名) | 2027-01-14 | 21 天 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) | 综合 | €25,000 EUR | ITU |
-| 2027-01-29 | — | 43 天 | [5-Day AI Evaluation Intensive Course with Google](https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google) | 综合 | KUDOS 0 | Google |
-| 2027-02-06 | — | 51 天 | [AI Agents for RAN Challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge) | 综合 | €30,000 EUR | ITU |
-| 2027-02-14 | — | 59 天 | [Green Rising Methane Innovation Challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge) | 综合 | $10,000 USD | Zindi |
-| 2027-02-26 | — | 71 天 | [⚠️ 2027 腾讯犀牛鸟精英人才计划](https://ur.tencent.com/) | 综合 | 奖学金 + 一年校企双导师培养与访学（金额以当年公告为准） | 腾讯高校合作 |
-| 2027-02-28 | — | 73 天 | [第七届“白鹭杯”海峡工业设计大奖赛](https://www.52jingsai.com/article-24236-1.html) | 综合 | 奖金5万元）、白鹭金奖6名（产品组每个类别各1名，每名奖金2万元 | jingsai |
-| 2027-03-01 | — | 74 天 | [PetFinder.my - AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | 综合 | USD 50,000 | PetFinder.my |
-| 2027-03-02 | — | 75 天 | [FarmEdge TinyML Challenge](https://zindi.africa/competitions/farmedge-tinyml-challenge) | 综合 | $1,000 USD | ITU |
-| 2027-03-31 | — | 104 天 | [⚠️ Google Summer of Code 2027](https://summerofcode.withgoogle.com/) | 综合 | 按项目规模发放 stipend（近年约 $1,500–6,600） | Google Open Source |
-| 2027-03-31 | — | 104 天 | [⚠️ 2026—2027紫金奖·AIGC创意大赛](https://hd3.jstv.com/zijinaigc/register.html?utm_source=aibetas.com) | 综合 | 100万元 | 江苏省广播电视总台、南京江北新区管委会、抖音集团 |
-| 2027-04-15 | — | 119 天 | [⚠️ 2027 科学探索奖](https://xplorerprize.org/) | 综合 | 每人 300 万元（5 年，可自由支配），每年不超过 50 人 | 新基石科学基金会（腾讯公司资助） |
-| 2027-06-28 | — | 193 天 | [⚠️ 2027 达摩院青橙奖](https://damo.alibaba.com/damo-academy-young-fellow) | 综合 | 奖金 + 科研资源（近年约 100 万元/人，以官网为准） | 阿里巴巴达摩院 / 阿里公益 |
-| 2027-10-08 | — | 295 天 | [⚠️ 2027 百度奖学金（第十四届）](https://scholarship.baidu.com/) | 综合 | 20 万元科研奖金/人，评选 10 人 | 百度 |
+| 2026-12-20 | — | 2 天 | [⚠️ 腾讯设计Ardot「救救我的AI味儿」改造大赛](https://www.aibetas.com/aigc_events/ardot-ai-flavor-redesign-2026) | 综合 | 4.2万元奖金 | aibetas |
+| 2026-12-24 | — | 6 天 | [⚠️ 创意无界·AI影视创作大赛](https://www.aibetas.com/aigc_events/qixiang-creative-ai-film-competition-2026) | 综合 | 最高5万元 | aibetas |
+| 2026-12-25 | — | 7 天 | [⚠️ 周深《生如歌》AIMV创作大赛](https://www.aibetas.com/aigc_events/kling-shengruge-aimv-2026) | 综合 | — | aibetas |
+| 2026-12-25 | — | 7 天 | [⚠️ TRAE AI全国大学生创造力大赛](https://www.aibetas.com/aigc_events/trae-university-creativity-2026) | 综合 | 最高3万元 | aibetas |
+| 2026-12-27 | — | 9 天 | [ETHChiangmai & Longevity Hackathon 2026](https://chiangmai.devfolio.co/) | 综合 | — | devfolio |
+| 2026-12-28 | — | 10 天 | [⚠️ 2026 AIGC和氏璧奖短视频创作大赛](https://www.aibetas.com/aigc_events/handan-heshibi-aigc-video-2026) | 综合 | 10万元 | aibetas |
+| 2026-12-30 | — | 12 天 | [⚠️ 大众创享·诗意读城](https://www.aibetas.com/aigc_events/697) | 综合 | — | aibetas |
+| 2026-12-31 | — | 13 天 | [Predict Cross-sectional Equity Returns](https://hub.crunchdao.com/competitions/datacrunch-2) | 综合 | $52,000 | Crunch Capital / CrunchDAO |
+| 2026-12-31 | — | 13 天 | [⚠️ 首届江苏省消防宣传AIGC短视频创作大赛](https://www.aibetas.com/aigc_events/jiangsu-fire-aigc-video-competition-2026) | 综合 | — | aibetas |
+| 2026-12-31 | — | 13 天 | [⚠️ FlovaAI×HappyWan×阿里云AI视频创作大赛](https://www.aibetas.com/aigc_events/flova-happywan-aliyun-video-competition-2026) | 综合 | 50万元 | aibetas |
+| 2026-12-31 | — | 13 天 | [⚠️ 2026镇江首届AIGC视频创作大赛](https://www.aibetas.com/aigc_events/zhenjiang-aigc-video-competition-2026) | 综合 | 最高1.5万元 | aibetas |
+| 2026-12-31 | — | 13 天 | [⚠️ “用AI讲好潍坊故事”潍坊AIGC创意视频大赛](https://www.aibetas.com/aigc_events/weifang-aigc-video-competition-2026) | 综合 | — | aibetas |
+| 2027-01-01 | — | 14 天 | [Predicting Employee Attrition](https://www.kaggle.com/competitions/playground-series-s6e12) | 综合 | 实物奖品 (SWAG) | Kaggle |
+| 2027-01-07 (报名) | 2027-01-14 | 20 天 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge) | 综合 | €25,000 EUR | ITU |
+| 2027-01-10 | — | 23 天 | [SKYVEX'27](https://skyvex.devfolio.co/) | 综合 | — | devfolio |
+| 2027-01-16 | — | 29 天 | [Techacks 5.0](https://techacks05.devfolio.co/) | 综合 | — | devfolio |
+| 2027-01-29 | — | 42 天 | [5-Day AI Evaluation Intensive Course with Google](https://www.kaggle.com/competitions/5-day-ai-evaluation-intensive-course-with-google) | 综合 | KUDOS 0 | Google |
+| 2027-01-30 | — | 43 天 | [Hackpulse : The heist](https://hackpulse-the-heist.devfolio.co/) | 综合 | — | devfolio |
+| 2027-02-05 | — | 49 天 | [haxfinity](https://haxfinity.devfolio.co/) | 综合 | — | devfolio |
+| 2027-02-06 | — | 50 天 | [AI Agents for RAN Challenge](https://zindi.africa/competitions/ai-agents-for-ran-challenge) | 综合 | €30,000 EUR | ITU |
+| 2027-02-14 | — | 58 天 | [Green Rising Methane Innovation Challenge](https://zindi.africa/competitions/green-rising-methane-innovation-challenge) | 综合 | $10,000 USD | Zindi |
+| 2027-02-14 | — | 58 天 | [Minefesto 2K27](https://minefesto2k27.devfolio.co/) | 综合 | — | devfolio |
+| 2027-02-26 | — | 70 天 | [⚠️ 2027 腾讯犀牛鸟精英人才计划](https://ur.tencent.com/) | 综合 | 奖学金 + 一年校企双导师培养与访学（金额以当年公告为准） | 腾讯高校合作 |
+| 2027-02-28 | — | 72 天 | [第七届“白鹭杯”海峡工业设计大奖赛](https://www.52jingsai.com/article-24236-1.html) | 综合 | 奖金5万元）、白鹭金奖6名（产品组每个类别各1名，每名奖金2万元 | jingsai |
+| 2027-03-01 | — | 73 天 | [PetFinder.my - AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | 综合 | USD 50,000 | PetFinder.my |
+| 2027-03-02 | — | 74 天 | [FarmEdge TinyML Challenge](https://zindi.africa/competitions/farmedge-tinyml-challenge) | 综合 | $1,000 USD | ITU |
+| 2027-03-31 | — | 103 天 | [⚠️ Google Summer of Code 2027](https://summerofcode.withgoogle.com/) | 综合 | 按项目规模发放 stipend（近年约 $1,500–6,600） | Google Open Source |
+| 2027-03-31 | — | 103 天 | [⚠️ 2026—2027紫金奖·AIGC创意大赛](https://hd3.jstv.com/zijinaigc/register.html?utm_source=aibetas.com) | 综合 | 100万元 | 江苏省广播电视总台、南京江北新区管委会、抖音集团 |
+| 2027-04-15 | — | 118 天 | [⚠️ 2027 科学探索奖](https://xplorerprize.org/) | 综合 | 每人 300 万元（5 年，可自由支配），每年不超过 50 人 | 新基石科学基金会（腾讯公司资助） |
+| 2027-06-28 | — | 192 天 | [⚠️ 2027 达摩院青橙奖](https://damo.alibaba.com/damo-academy-young-fellow) | 综合 | 奖金 + 科研资源（近年约 100 万元/人，以官网为准） | 阿里巴巴达摩院 / 阿里公益 |
+| 2027-10-08 | — | 294 天 | [⚠️ 2027 百度奖学金（第十四届）](https://scholarship.baidu.com/) | 综合 | 20 万元科研奖金/人，评选 10 人 | 百度 |
 
 ### 在列表页出现、但来源未提供截止日
 
@@ -240,27 +249,27 @@
 
 | 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
 |---|---|---|---|---|---|
-| 2030-01-01 | 1111 天 | [Titanic - Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
-| 2030-01-01 | 1111 天 | [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques) | 综合 | 无奖金（练习赛） | Kaggle |
-| 2030-01-02 | 1112 天 | [Housing Prices Competition for Kaggle Learn Users](https://www.kaggle.com/competitions/home-data-for-ml-course) | 综合 | 无奖金（练习赛） | Kaggle |
-| 2030-01-01 | 1111 天 | [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
-| 2030-01-01 | 1111 天 | [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
-| 2030-07-01 | 1292 天 | [Store Sales - Time Series Forecasting](https://www.kaggle.com/competitions/store-sales-time-series-forecasting) | 综合 | 无奖金（练习赛） | Kaggle |
-| 2030-01-01 | 1111 天 | [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started) | 大模型 / Agent | 无奖金（练习赛） | Kaggle |
-| 2030-07-02 | 1293 天 | [LLM Classification Finetuning](https://www.kaggle.com/competitions/llm-classification-finetuning) | 大模型 / Agent | 无奖金（练习赛） | Kaggle |
-| 2030-01-01 | 1111 天 | [Connect X](https://www.kaggle.com/competitions/connectx) | 综合 | 无奖金（练习赛） | Kaggle |
-| 2030-06-04 | 1265 天 | [Petals to the Metal - Flower Classification on TPU](https://www.kaggle.com/competitions/tpu-getting-started) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
-| 2030-07-02 | 1293 天 | [Contradictory, My Dear Watson](https://www.kaggle.com/competitions/contradictory-my-dear-watson) | 大模型 / Agent | 无奖金（练习赛） | Kaggle |
-| 2028-01-01 | 380 天 | [STOIC2021 - COVID-19 AI Challenge](https://stoic2021.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2028-09-20 | 643 天 | [SynthRAD2023](https://synthrad2023.grand-challenge.org/) | 医疗健康 | Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
-| 2060-12-31 | 12433 天 | [Multi-Modality Abdominal Multi-Organ Segmentation Challenge 2022](https://amos22.grand-challenge.org/) | 医疗健康 | Monetary, Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
-| 2028-03-16 | 455 天 | [Robust Non-rigid Registration Challenge for Expansion Microscopy](https://rnr-exm.grand-challenge.org/) | 医疗健康 | Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
-| 2027-12-31 | 379 天 | [SPIDER](https://spider.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2033-10-15 | 2494 天 | [Foundation Model Prompting for Medical Image Classification](https://medfm2023.grand-challenge.org/) | 医疗健康 | Monetary, Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
-| 2028-09-30 | 653 天 | [ToothFairy2: Multi-Structure Segmentation in CBCT Volumes](https://toothfairy2.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2030-03-16 | 1185 天 | [SynthRAD2025](https://synthrad2025.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
-| 2030-04-01 | 1201 天 | [PUMA: Panoptic segmentation of nUclei and tissue in MelanomA](https://puma.grand-challenge.org/) | 科学智能 AI4S | — | Grand Challenge / MICCAI 社区 |
-| 2030-12-31 | 1475 天 | [ToothFairy3: Multi-Class Segmentation in CBCT Volumes](https://toothfairy3.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2030-01-01 | 1110 天 | [Titanic - Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
+| 2030-01-01 | 1110 天 | [House Prices - Advanced Regression Techniques](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques) | 综合 | 无奖金（练习赛） | Kaggle |
+| 2030-01-02 | 1111 天 | [Housing Prices Competition for Kaggle Learn Users](https://www.kaggle.com/competitions/home-data-for-ml-course) | 综合 | 无奖金（练习赛） | Kaggle |
+| 2030-01-01 | 1110 天 | [Spaceship Titanic](https://www.kaggle.com/competitions/spaceship-titanic) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
+| 2030-01-01 | 1110 天 | [Digit Recognizer](https://www.kaggle.com/competitions/digit-recognizer) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
+| 2030-07-01 | 1291 天 | [Store Sales - Time Series Forecasting](https://www.kaggle.com/competitions/store-sales-time-series-forecasting) | 综合 | 无奖金（练习赛） | Kaggle |
+| 2030-01-01 | 1110 天 | [Natural Language Processing with Disaster Tweets](https://www.kaggle.com/competitions/nlp-getting-started) | 大模型 / Agent | 无奖金（练习赛） | Kaggle |
+| 2030-07-02 | 1292 天 | [LLM Classification Finetuning](https://www.kaggle.com/competitions/llm-classification-finetuning) | 大模型 / Agent | 无奖金（练习赛） | Kaggle |
+| 2030-01-01 | 1110 天 | [Connect X](https://www.kaggle.com/competitions/connectx) | 综合 | 无奖金（练习赛） | Kaggle |
+| 2030-06-04 | 1264 天 | [Petals to the Metal - Flower Classification on TPU](https://www.kaggle.com/competitions/tpu-getting-started) | 计算机视觉 | 无奖金（练习赛） | Kaggle |
+| 2030-07-02 | 1292 天 | [Contradictory, My Dear Watson](https://www.kaggle.com/competitions/contradictory-my-dear-watson) | 大模型 / Agent | 无奖金（练习赛） | Kaggle |
+| 2028-01-01 | 379 天 | [STOIC2021 - COVID-19 AI Challenge](https://stoic2021.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2028-09-20 | 642 天 | [SynthRAD2023](https://synthrad2023.grand-challenge.org/) | 医疗健康 | Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
+| 2060-12-31 | 12432 天 | [Multi-Modality Abdominal Multi-Organ Segmentation Challenge 2022](https://amos22.grand-challenge.org/) | 医疗健康 | Monetary, Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
+| 2028-03-16 | 454 天 | [Robust Non-rigid Registration Challenge for Expansion Microscopy](https://rnr-exm.grand-challenge.org/) | 医疗健康 | Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
+| 2027-12-31 | 378 天 | [SPIDER](https://spider.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2033-10-15 | 2493 天 | [Foundation Model Prompting for Medical Image Classification](https://medfm2023.grand-challenge.org/) | 医疗健康 | Monetary, Publication, Speaking Engagement | Grand Challenge / MICCAI 社区 |
+| 2028-09-30 | 652 天 | [ToothFairy2: Multi-Structure Segmentation in CBCT Volumes](https://toothfairy2.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2030-03-16 | 1184 天 | [SynthRAD2025](https://synthrad2025.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
+| 2030-04-01 | 1200 天 | [PUMA: Panoptic segmentation of nUclei and tissue in MelanomA](https://puma.grand-challenge.org/) | 科学智能 AI4S | — | Grand Challenge / MICCAI 社区 |
+| 2030-12-31 | 1474 天 | [ToothFairy3: Multi-Class Segmentation in CBCT Volumes](https://toothfairy3.grand-challenge.org/) | 医疗健康 | — | Grand Challenge / MICCAI 社区 |
 
 </details>
 
@@ -268,22 +277,22 @@
 
 | 来源 | 状态 | 条数 | 耗时 | 说明 |
 |---|---|---|---|---|
-| Kaggle | ✅ 正常 | 767 | 3697 ms | 扫描 767 项 |
-| ML Contests | ✅ 正常 | 417 | 199 ms | 417 项（含已截止，按截止日过滤） |
-| Grand Challenge | ✅ 正常 | 264 | 3069 ms | API 返回 264 项 |
-| DataFountain | ✅ 正常 | 30 | 8917 ms | 列表页 30 条 + ID 递进探 8 个（1177–1184）补到 0 条 |
-| AIcrowd | ✅ 正常 | 18 | 720 ms | 列表页解析 18 条 |
-| CodaLab Competitions | ✅ 正常 | 379 | 3841 ms | 列表页解析 379 条 |
-| DrivenData | ✅ 正常 | 54 | 776 ms | 列表页解析 54 条 |
-| EvalAI | ❌ 失败 | 0 | 282 ms | present 接口 HTTP 503 |
-| Devfolio | ❌ 失败 | 0 | 108 ms | HTTP 403 |
-| TAIKAI | ✅ 正常 | 7 | 1422 ms | 列表 20 场，AI 相关 7 场（过滤掉 13 场） |
-| AIBetas 竞赛日历 | ✅ 正常 | 11 | 9045 ms | 竞赛日历 10 条 + 全部赛事列表补 1 条（聚合站转述，字段以官网为准） |
-| 我爱竞赛网 | ✅ 正常 | 24 | 12758 ms | 科技大赛 列表 25 条 / 抓详情 8 条；IT应用开发 列表 28 条 / 抓详情 8 条；创业大赛 列表 24 条 / 抓详情 8 条 |
-| 玻尔 Playground | ✅ 正常 | 6 | 1409 ms | 6 个公开赛季（在办 2，无固定截止 1）；接口不含奖金/名额 |
-| 大衍 AI4S | ✅ 正常 | 3 | 4723 ms | 3 场竞赛（活动页共 9 条，跳过会议/活动 6 条）；报名截止与提交截止分开存 |
-| Zindi | ✅ 正常 | 5 | 818 ms | 5 场在办（API 报 open_count=5）；奖金单位为平台原币种，队伍数只进 evidence |
-| lablab.ai | ✅ 正常 | 20 | 3981 ms | 列表 24 个，抓了 20 个详情页，成功 20 个 |
+| Kaggle | ✅ 正常 | 768 | 2951 ms | 扫描 768 项 |
+| ML Contests | ✅ 正常 | 418 | 194 ms | 418 项（含已截止，按截止日过滤） |
+| Grand Challenge | ✅ 正常 | 264 | 1818 ms | API 返回 264 项 |
+| DataFountain | ✅ 正常 | 30 | 5419 ms | 列表页 30 条 + ID 递进探 8 个（1177–1184）补到 0 条 |
+| AIcrowd | ✅ 正常 | 18 | 666 ms | 列表页解析 18 条 |
+| CodaLab Competitions | ✅ 正常 | 379 | 4064 ms | 列表页解析 379 条 |
+| DrivenData | ✅ 正常 | 54 | 1166 ms | 列表页解析 54 条 |
+| EvalAI | ❌ 失败 | 0 | 43 ms | present 接口 HTTP 503 |
+| Devfolio | ✅ 正常 | 6 | 1092 ms | 扫到 28 场，AI 相关 6 场（关键词过滤掉 22 场） |
+| TAIKAI | ✅ 正常 | 7 | 1104 ms | 列表 20 场，AI 相关 7 场（过滤掉 13 场） |
+| AIBetas 竞赛日历 | ✅ 正常 | 11 | 4850 ms | 竞赛日历 10 条 + 全部赛事列表补 1 条（聚合站转述，字段以官网为准） |
+| 我爱竞赛网 | ✅ 正常 | 24 | 7553 ms | 科技大赛 列表 25 条 / 抓详情 8 条；IT应用开发 列表 28 条 / 抓详情 8 条；创业大赛 列表 24 条 / 抓详情 8 条 |
+| 玻尔 Playground | ✅ 正常 | 6 | 1416 ms | 6 个公开赛季（在办 2，无固定截止 1）；接口不含奖金/名额 |
+| 大衍 AI4S | ✅ 正常 | 3 | 9076 ms | 3 场竞赛（活动页共 9 条，跳过会议/活动 6 条）；报名截止与提交截止分开存 |
+| Zindi | ✅ 正常 | 5 | 554 ms | 5 场在办（API 报 open_count=5）；奖金单位为平台原币种，队伍数只进 evidence |
+| lablab.ai | ✅ 正常 | 20 | 2883 ms | 列表 24 个，抓了 20 个详情页，成功 20 个 |
 | 人工维护清单 | ✅ 正常 | 31 | 0 ms | curated.json 31 条（其中 21 条是第三方转述，摘要里标 ⚠️） |
 
 > 任何一个来源连续失败都要当成真问题处理：**不要以为「没新赛事」**，先看这张表。
