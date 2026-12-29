@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:21:46.285Z",
+  "updatedAt": "2026-12-29T07:52:41.274Z",
   "items": {
     "curated:kesuan-zhyao-2026": {
       "id": "curated:kesuan-zhyao-2026",
@@ -11728,8 +11728,8 @@
       "confidence": "",
       "tags": [
         "binary classification",
-        "beginner",
         "tabular",
+        "beginner",
         "categorizationaccuracy"
       ],
       "reminded": {
@@ -25021,8 +25021,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "time series analysis",
+        "tabular",
         "pollution",
         "mcrmsle"
       ],
@@ -25233,8 +25233,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "time series analysis",
+        "tabular",
         "beginner",
         "smape"
       ],
@@ -25261,8 +25261,8 @@
       "confidence": "",
       "tags": [
         "beginner",
-        "classification",
         "tabular",
+        "classification",
         "multiclass classification",
         "multiclassloss"
       ],
@@ -25529,8 +25529,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "health conditions",
+        "multiclass classification",
         "beginner",
         "tabular",
         "map@{k}"
@@ -25609,9 +25609,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "image",
         "tpu",
         "plants",
-        "image",
         "fscoremacro"
       ],
       "reminded": {},
@@ -25823,8 +25823,8 @@
       "confidence": "",
       "tags": [
         "tabular",
-        "housing",
         "beginner",
+        "housing",
         "regression",
         "rmse"
       ],
@@ -26137,8 +26137,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "text",
         "food",
+        "text",
         "multiclass classification",
         "categorizationaccuracy"
       ],
@@ -26217,9 +26217,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "text",
         "internet",
         "binary classification",
+        "text",
         "auc"
       ],
       "reminded": {},
@@ -26324,10 +26324,10 @@
       "confidence": "",
       "tags": [
         "image",
-        "cnn",
-        "plants",
         "regression",
         "transformer",
+        "plants",
+        "cnn",
         "r2 score"
       ],
       "reminded": {},
@@ -26352,9 +26352,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "multiclass classification",
         "tabular",
         "text",
+        "multiclass classification",
         "custom metric"
       ],
       "reminded": {},
@@ -27070,8 +27070,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "linguistics",
         "text",
+        "linguistics",
         "levenshteinmean"
       ],
       "reminded": {},
@@ -27096,8 +27096,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "public safety",
         "image",
+        "public safety",
         "map@{k}"
       ],
       "reminded": {},
@@ -27223,8 +27223,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "earth and nature",
         "image",
+        "earth and nature",
         "computer vision",
         "classification",
         "custom metric"
@@ -27323,9 +27323,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "geospatial analysis",
         "image",
         "environment",
-        "geospatial analysis",
         "meanbesterroratk"
       ],
       "reminded": {},
@@ -27350,8 +27350,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "geospatial analysis",
         "environment",
+        "geospatial analysis",
         "image",
         "fscorebetamicro"
       ],
@@ -27378,8 +27378,8 @@
       "confidence": "",
       "tags": [
         "image",
-        "plants",
         "animals",
+        "plants",
         "meanbesterroratk"
       ],
       "reminded": {},
@@ -27584,9 +27584,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "weather and climate",
         "data analytics",
-        "tabular",
-        "weather and climate"
+        "tabular"
       ],
       "reminded": {},
       "closedReported": true
@@ -28504,8 +28504,8 @@
       "confidence": "",
       "tags": [
         "tabular",
-        "healthcare",
         "biology",
+        "healthcare",
         "custom metric"
       ],
       "reminded": {},
@@ -28583,9 +28583,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "artificial intelligence",
-        "games",
         "reinforcement learning",
+        "games",
+        "artificial intelligence",
         "simulations",
         "custom metric"
       ],
@@ -28660,8 +28660,8 @@
       "confidence": "",
       "tags": [
         "regression",
-        "tabular",
         "manufacturing",
+        "tabular",
         "rmsle"
       ],
       "reminded": {},
@@ -28735,9 +28735,9 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
+        "tabular",
         "business",
         "geography",
-        "tabular",
         "custom metric"
       ],
       "reminded": {},
@@ -28762,8 +28762,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "computer vision",
+        "image",
         "custom metric"
       ],
       "reminded": {},
@@ -28788,8 +28788,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "basketball",
         "sports",
+        "basketball",
         "logloss"
       ],
       "reminded": {},
@@ -28814,8 +28814,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "computer vision",
         "image",
+        "computer vision",
         "custom metric"
       ],
       "reminded": {},
@@ -28888,8 +28888,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "image",
         "computer vision",
+        "image",
         "custom metric"
       ],
       "reminded": {},
@@ -28988,8 +28988,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "diseases",
         "healthcare",
+        "diseases",
         "auc"
       ],
       "reminded": {},
@@ -29159,8 +29159,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "sports",
         "basketball",
+        "sports",
         "tabular",
         "logloss"
       ],
@@ -30426,8 +30426,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "basketball",
         "sports",
+        "basketball",
         "logloss"
       ],
       "reminded": {},
@@ -31048,8 +31048,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "sports",
         "basketball",
+        "sports",
         "rmse"
       ],
       "reminded": {},
@@ -50785,6 +50785,7 @@
       ],
       "reminded": {
         "2027-01-03": [
+          14,
           7
         ]
       },
@@ -50814,9 +50815,35 @@
       ],
       "reminded": {
         "2027-01-10": [
+          30,
           14
         ]
       },
+      "closedReported": false
+    },
+    "jingsai:24294": {
+      "id": "jingsai:24294",
+      "source": "jingsai",
+      "name": "第十四届&quot;学创杯&quot;全国大学生创业综合模拟演训活动正式启动",
+      "url": "https://www.52jingsai.com/article-24294-1.html",
+      "organizer": "",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "deadline": null,
+      "regDeadline": null,
+      "effectiveDeadline": null,
+      "deadlineIsReg": false,
+      "prize": "",
+      "status": "open",
+      "category": "general",
+      "region": "cn",
+      "kind": "competition",
+      "confidence": "",
+      "tags": [
+        "cn-contest",
+        "chuangye"
+      ],
+      "reminded": {},
       "closedReported": false
     }
   }
