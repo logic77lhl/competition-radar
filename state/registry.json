@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T04:58:53.713Z",
+  "updatedAt": "2027-01-02T07:28:55.372Z",
   "items": {
     "curated:kesuan-zhyao-2026": {
       "id": "curated:kesuan-zhyao-2026",
@@ -26495,8 +26495,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "tabular",
         "animals",
+        "tabular",
         "binary classification",
         "auc"
       ],
@@ -50947,8 +50947,8 @@
       "kind": "competition",
       "confidence": "",
       "tags": [
-        "beginner",
         "tabular",
+        "beginner",
         "mcrmse"
       ],
       "reminded": {

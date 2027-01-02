@@ -1,8 +1,8 @@
 # 参赛机会雷达 · 2027-01-02
 
-> 采集时间 2027-01-02 04:58:53Z，耗时 99.1s。本次共 1866 条记录，其中在办且有截止日 46 条、新增 1 条、临近截止提醒 7 条。
+> 采集时间 2027-01-02 07:28:55Z，耗时 99.2s。本次共 1866 条记录，其中在办且有截止日 46 条、新增 0 条、临近截止提醒 0 条。
 
-**一句话**：发现 1 个此前没见过的赛事；有 7 个截止日在 30 天内。
+**一句话**：没有发现新赛事；30 天内没有临近截止。
 
 > 已合并 146 条跨来源重复记录（同一赛事同时出现在多个平台）。
 
@@ -41,38 +41,6 @@ _目前没有能算出单份奖金的赛事。_
 | ¥50,000 | [⚠️ “AI北京”城市公共品牌IP共创大赛](https://www.aibetas.com/aigc_events/ai-beijing-city-ip-competition-2026) | 103 天 | aibetas |
 | ¥7,200 | [FarmEdge TinyML Challenge](https://zindi.africa/competitions/farmedge-tinyml-challenge) | 59 天 | zindi |
 | ¥5,000 | [⚠️ 圣城杯·“Hi邹城”文旅AI创意大赛](https://www.aibetas.com/aigc_events/zoucheng-hi-cultural-ai-competition-2026) | 8 天 | aibetas |
-
-## 一、临近截止（该动手了）
-
-| 截止 | 提交截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
-|---|---|---|---|---|---|---|
-| 2027-01-02 (报名) | 2027-01-09 | **今天** | [The Pokémon Company - PTCG AI Battle Challenge Playground](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 大模型 / Agent | 实物奖品 (SWAG) | The Pokémon Company - PTCGABC Team |
-| 2027-01-03 | — | 1 天 | [⚠️ 宜春AIGC创作大赛正式开启](https://www.aibetas.com/aigc_events/yichun-aigc-creation-competition) | 综合 | — | aibetas |
-| 2027-01-09 | — | 7 天 | [CLIP2 - The 2nd Cadenza Lyrics Intelligibility Prediction Challenge](https://eval.ai/web/challenges/challenge-page/2703/overview) | 综合 | — | Cadenza Project Team |
-| 2027-01-14 | — | 12 天 | [⚠️ LibTV × AI Action 阿里云AI影像创作大赛](https://www.aibetas.com/aigc_events/libtv-ai-action-aliyun-2027) | 综合 | 120万元 | aibetas |
-| 2027-01-16 | — | 14 天 | [2026 Genomes to Fields (G2F) Maize Genotype x Environment Prediction Competition](https://eval.ai/web/challenges/challenge-page/2742/overview) | 科学智能 AI4S | — | G2F_GxE |
-| 2027-01-30 | — | 28 天 | [第九届江苏体育文化创意与设计大赛](https://www.52jingsai.com/article-24271-1.html) | 综合 | — | jingsai |
-| 2027-02-01 | — | 30 天 | [Predict Rental Price](https://www.kaggle.com/competitions/playground-predict-rental-price) | 综合 | 实物奖品 (SWAG) | Kaggle |
-
-## 二、新增赛事（首次出现在雷达里）
-
-| 截止 | 剩余 | 赛事 | 方向 | 奖金 | 主办 / 来源 |
-|---|---|---|---|---|---|
-| 2027-01-30 | 28 天 | [第九届江苏体育文化创意与设计大赛](https://www.52jingsai.com/article-24271-1.html) | 综合 | — | jingsai |
-
-<details><summary>新增条目的取证线索</summary>
-
-- **第九届江苏体育文化创意与设计大赛**（jingsai）：我爱竞赛网 · IT应用开发 列表 + 详情页「截止日期：2027年1月30日」
-
-</details>
-
-## 三、变更与状态切换
-
-**刚刚截止（不再可报名）**
-
-| 截止 | 赛事 | 来源 |
-|---|---|---|
-| 2027-01-01 | [⚠️ 玻尔 AI 产品挑战赛 · 12月赛](https://play.bohrium.com/competition/2026-12) | curated |
 
 ## 在办赛事总表（按截止日升序）
 
@@ -255,22 +223,22 @@ _目前没有能算出单份奖金的赛事。_
 
 | 来源 | 状态 | 条数 | 耗时 | 说明 |
 |---|---|---|---|---|
-| Kaggle | ✅ 正常 | 769 | 3876 ms | 扫描 769 项 |
-| ML Contests | ✅ 正常 | 419 | 274 ms | 419 项（含已截止，按截止日过滤） |
-| Grand Challenge | ✅ 正常 | 264 | 1835 ms | API 返回 264 项 |
-| DataFountain | ✅ 正常 | 0 | 98990 ms | GET https://www.datafountain.cn/competitions/1184 failed after 2 attempts: fetch failed |
-| AIcrowd | ✅ 正常 | 18 | 799 ms | 列表页解析 18 条 |
-| CodaLab Competitions | ✅ 正常 | 377 | 3812 ms | 列表页解析 377 条 |
-| DrivenData | ✅ 正常 | 55 | 1303 ms | 列表页解析 55 条 |
-| EvalAI | ✅ 正常 | 3 | 862 ms | present 13 / future 0（共 13 项，跳过 10 个 2099 占位日的常设 benchmark） |
-| Devfolio | ✅ 正常 | 2 | 1336 ms | 扫到 28 场，AI 相关 2 场（关键词过滤掉 26 场） |
-| TAIKAI | ✅ 正常 | 7 | 1147 ms | 列表 20 场，AI 相关 7 场（过滤掉 13 场） |
-| AIBetas 竞赛日历 | ✅ 正常 | 9 | 5069 ms | 竞赛日历 9 条 + 全部赛事列表补 0 条（聚合站转述，字段以官网为准） |
-| 我爱竞赛网 | ✅ 正常 | 24 | 6902 ms | 科技大赛 列表 22 条 / 抓详情 8 条；IT应用开发 列表 26 条 / 抓详情 8 条；创业大赛 列表 24 条 / 抓详情 8 条 |
-| 玻尔 Playground | ✅ 正常 | 6 | 1371 ms | 6 个公开赛季（在办 1，无固定截止 0）；接口不含奖金/名额 |
-| 大衍 AI4S | ✅ 正常 | 3 | 8630 ms | 3 场竞赛（活动页共 10 条，跳过会议/活动 7 条）；报名截止与提交截止分开存 |
-| Zindi | ✅ 正常 | 5 | 1014 ms | 5 场在办（API 报 open_count=5）；奖金单位为平台原币种，队伍数只进 evidence |
-| lablab.ai | ✅ 正常 | 20 | 3045 ms | 列表 24 个，抓了 20 个详情页，成功 20 个 |
+| Kaggle | ✅ 正常 | 769 | 4056 ms | 扫描 769 项 |
+| ML Contests | ✅ 正常 | 419 | 160 ms | 419 项（含已截止，按截止日过滤） |
+| Grand Challenge | ✅ 正常 | 264 | 1821 ms | API 返回 264 项 |
+| DataFountain | ✅ 正常 | 0 | 99079 ms | GET https://www.datafountain.cn/competitions/1184 failed after 2 attempts: fetch failed |
+| AIcrowd | ✅ 正常 | 18 | 676 ms | 列表页解析 18 条 |
+| CodaLab Competitions | ✅ 正常 | 377 | 3487 ms | 列表页解析 377 条 |
+| DrivenData | ✅ 正常 | 55 | 1340 ms | 列表页解析 55 条 |
+| EvalAI | ✅ 正常 | 3 | 297 ms | present 13 / future 0（共 13 项，跳过 10 个 2099 占位日的常设 benchmark） |
+| Devfolio | ✅ 正常 | 2 | 1085 ms | 扫到 28 场，AI 相关 2 场（关键词过滤掉 26 场） |
+| TAIKAI | ✅ 正常 | 7 | 631 ms | 列表 20 场，AI 相关 7 场（过滤掉 13 场） |
+| AIBetas 竞赛日历 | ✅ 正常 | 9 | 6822 ms | 竞赛日历 9 条 + 全部赛事列表补 0 条（聚合站转述，字段以官网为准） |
+| 我爱竞赛网 | ✅ 正常 | 24 | 7651 ms | 科技大赛 列表 22 条 / 抓详情 8 条；IT应用开发 列表 26 条 / 抓详情 8 条；创业大赛 列表 24 条 / 抓详情 8 条 |
+| 玻尔 Playground | ✅ 正常 | 6 | 1703 ms | 6 个公开赛季（在办 1，无固定截止 0）；接口不含奖金/名额 |
+| 大衍 AI4S | ✅ 正常 | 3 | 6459 ms | 3 场竞赛（活动页共 10 条，跳过会议/活动 7 条）；报名截止与提交截止分开存 |
+| Zindi | ✅ 正常 | 5 | 609 ms | 5 场在办（API 报 open_count=5）；奖金单位为平台原币种，队伍数只进 evidence |
+| lablab.ai | ✅ 正常 | 20 | 2391 ms | 列表 24 个，抓了 20 个详情页，成功 20 个 |
 | 人工维护清单 | ✅ 正常 | 31 | 0 ms | curated.json 31 条（其中 21 条是第三方转述，摘要里标 ⚠️） |
 
 > 任何一个来源连续失败都要当成真问题处理：**不要以为「没新赛事」**，先看这张表。
